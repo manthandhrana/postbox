@@ -1,0 +1,88 @@
+{
+  "id": "festival.eid-mubarak",
+  "name": "Eid Mubarak",
+  "category": "festival",
+  "description": "Heartfelt Eid wishes",
+  "tags": [
+    "festival",
+    "festive"
+  ],
+  "accent": "#0d9488",
+  "doc": {
+    "settings": {
+      "bg": "#dff5f1",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Georgia, Times New Roman, serif",
+      "textColor": "#1f2937",
+      "linkColor": "#0d9488",
+      "preheader": "May this blessed day bring you peace and happiness",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "qicycgt4",
+        "type": "hero",
+        "props": {
+          "emoji": "🌙",
+          "eyebrow": "Eid Mubarak",
+          "image": "",
+          "bg": "#134e4a",
+          "bgImage": "",
+          "title": "Eid Mubarak!",
+          "subtitle": "May this blessed day bring you peace and happiness",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 38,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#134e4a",
+          "align": "center",
+          "padY": 64,
+          "padX": 32
+        }
+      },
+      {
+        "id": "hinkw2rt",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nOn this joyous occasion, we wish you and your loved ones a very happy Eid. May Allah accept your prayers and fill your life with blessings.",
+          "fontSize": 17,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "5txxnt9k",
+        "type": "text",
+        "props": {
+          "text": "Eid Mubarak,\n**{{sender|Your Name}}**",
+          "fontSize": 16,
+          "lineHeight": 1.6,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "854k5m5e",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

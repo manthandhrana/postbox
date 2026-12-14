@@ -1,0 +1,179 @@
+{
+  "id": "newsletter.product-updates",
+  "name": "Product changelog",
+  "category": "newsletter",
+  "description": "Release notes that are pleasant to read",
+  "tags": [
+    "newsletter",
+    "heroFeatures"
+  ],
+  "accent": "#1e40af",
+  "doc": {
+    "settings": {
+      "bg": "#e1e9fa",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#1e40af",
+      "preheader": "Small changes that make a big difference",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "nvea0t8r",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#1e40af",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "t5c9kjqi",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Release 4.2",
+          "image": "",
+          "bg": "#172554",
+          "bgImage": "",
+          "title": "What’s new this month",
+          "subtitle": "Small changes that make a big difference",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "View full changelog",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#172554",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "6e7o6285",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nWe shipped a lot this month. These are the three updates we are most excited about.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "s4azjm1f",
+        "type": "columns",
+        "props": {
+          "items": [
+            {
+              "emoji": "📊",
+              "image": "",
+              "title": "Better reports",
+              "text": "Cleaner charts and exports."
+            },
+            {
+              "emoji": "🔔",
+              "image": "",
+              "title": "Smart alerts",
+              "text": "Only the notifications that matter."
+            },
+            {
+              "emoji": "⚙️",
+              "image": "",
+              "title": "Faster sync",
+              "text": "Updates appear instantly."
+            }
+          ],
+          "titleColor": "#172554",
+          "textColor": "#4b5563",
+          "align": "center",
+          "fontSize": 14,
+          "padY": 14,
+          "padX": 24,
+          "bg": "",
+          "cardBg": "#eff6ff",
+          "cardBorder": "#d7ddf1",
+          "cardRadius": 12
+        }
+      },
+      {
+        "id": "3qlwqyfs",
+        "type": "spacer",
+        "props": {
+          "height": 12
+        }
+      },
+      {
+        "id": "69zee9jt",
+        "type": "card",
+        "props": {
+          "eyebrow": "Coming soon",
+          "title": "Mobile app beta",
+          "text": "We are opening the beta to a few hundred users next month. Reply to this email to join the waitlist.",
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "accent": "#1e40af",
+          "bg": "#eff6ff",
+          "border": "#d2d9ef",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#172554",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "nmy447ul",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#1e40af",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "2tumla5y",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

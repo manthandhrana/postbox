@@ -1,0 +1,165 @@
+{
+  "id": "ecommerce.order-confirmation",
+  "name": "Order confirmation",
+  "category": "ecommerce",
+  "description": "Confirm an order with summary and timeline",
+  "tags": [
+    "ecommerce",
+    "receipt"
+  ],
+  "accent": "#059669",
+  "doc": {
+    "settings": {
+      "bg": "#e3f6ec",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#059669",
+      "preheader": "Thank you, your order is placed ✅",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "4csmtrzs",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#059669",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "m02nt51c",
+        "type": "heading",
+        "props": {
+          "eyebrow": "Order confirmed",
+          "eyebrowColor": "#059669",
+          "text": "Thank you, your order is placed ✅",
+          "fontSize": 30,
+          "color": "#064e3b",
+          "align": "left",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "0qg1yntp",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nWe have received your order and are getting it ready. You will get another email as soon as it ships.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "zj21b9k3",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Order number",
+              "value": "#A-20931"
+            },
+            {
+              "label": "Items",
+              "value": "2"
+            },
+            {
+              "label": "Delivery by",
+              "value": "Friday, 12 December"
+            },
+            {
+              "label": "Total paid",
+              "value": "₹3,499"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#cdeae1",
+          "fontSize": 15,
+          "boldLast": true,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "34iv9lxu",
+        "type": "steps",
+        "props": {
+          "items": [
+            {
+              "title": "Order placed",
+              "text": "We have your order."
+            },
+            {
+              "title": "Packed and shipped",
+              "text": "You will get tracking details."
+            },
+            {
+              "title": "Delivered",
+              "text": "Enjoy! Returns are free for 7 days."
+            }
+          ],
+          "accent": "#059669",
+          "numberColor": "#ffffff",
+          "titleColor": "#064e3b",
+          "textColor": "",
+          "padY": 10,
+          "padX": 32
+        }
+      },
+      {
+        "id": "9or8bn8q",
+        "type": "button",
+        "props": {
+          "text": "View my order",
+          "href": "https://",
+          "bg": "#059669",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "i4hpxi50",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "welcome.feedback-survey",
+  "name": "Feedback survey",
+  "category": "welcome",
+  "description": "Ask for two minutes of feedback",
+  "tags": [
+    "welcome",
+    "card"
+  ],
+  "accent": "#ea580c",
+  "doc": {
+    "settings": {
+      "bg": "#fde9d6",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#ea580c",
+      "preheader": "Got 2 minutes for us?",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "9qsxghde",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#ea580c",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "center",
+          "line": true,
+          "links": [],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "j2k4r48k",
+        "type": "heading",
+        "props": {
+          "eyebrow": "",
+          "eyebrowColor": "#ea580c",
+          "text": "Got 2 minutes for us?",
+          "fontSize": 28,
+          "color": "#7c2d12",
+          "align": "center",
+          "padY": 26,
+          "padX": 32
+        }
+      },
+      {
+        "id": "wf64wxbu",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nYour opinion helps us improve. The survey has only five short questions, and everyone who responds enters a draw for a gift voucher.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "center",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "pzlj5s2j",
+        "type": "button",
+        "props": {
+          "text": "Take the survey",
+          "href": "https://",
+          "bg": "#ea580c",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "0m00uciu",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Questions",
+              "value": "5"
+            },
+            {
+              "label": "Time needed",
+              "value": "2 minutes"
+            },
+            {
+              "label": "Prize",
+              "value": "₹2,000 gift voucher"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#fbdece",
+          "fontSize": 15,
+          "boldLast": false,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "p3870n8i",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

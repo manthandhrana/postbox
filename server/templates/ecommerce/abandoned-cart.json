@@ -1,0 +1,175 @@
+{
+  "id": "ecommerce.abandoned-cart",
+  "name": "Abandoned cart",
+  "category": "ecommerce",
+  "description": "Gently remind shoppers of items left behind",
+  "tags": [
+    "ecommerce",
+    "offer"
+  ],
+  "accent": "#d97706",
+  "doc": {
+    "settings": {
+      "bg": "#fdf1d6",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#d97706",
+      "preheader": "Your cart is saved and waiting for you",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "vz3js90x",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#d97706",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "urvvair4",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Still thinking?",
+          "image": "",
+          "bg": "#d97706",
+          "bgImage": "",
+          "title": "You left something behind 🛒",
+          "subtitle": "Your cart is saved and waiting for you",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 40,
+          "subSize": 17,
+          "buttonText": "Return to my cart",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#d97706",
+          "align": "center",
+          "padY": 58,
+          "padX": 32
+        }
+      },
+      {
+        "id": "9ge8v0xs",
+        "type": "spacer",
+        "props": {
+          "height": 8
+        }
+      },
+      {
+        "id": "ulp81ckc",
+        "type": "coupon",
+        "props": {
+          "label": "Complete your order and save",
+          "code": "COMEBACK5",
+          "note": "5% off, valid for 48 hours",
+          "bg": "#fffbeb",
+          "borderColor": "#d97706",
+          "codeColor": "#78350f",
+          "padY": 16,
+          "padX": 32
+        }
+      },
+      {
+        "id": "we56oltk",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nThe items in your cart are still available, but we cannot hold them for long.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "51bdnn8x",
+        "type": "columns",
+        "props": {
+          "items": [
+            {
+              "emoji": "🚚",
+              "image": "",
+              "title": "Free delivery",
+              "text": "On orders above ₹999"
+            },
+            {
+              "emoji": "↩️",
+              "image": "",
+              "title": "Easy returns",
+              "text": "7-day no-questions policy"
+            },
+            {
+              "emoji": "🔒",
+              "image": "",
+              "title": "Secure payment",
+              "text": "UPI, cards and wallets"
+            }
+          ],
+          "titleColor": "#78350f",
+          "textColor": "#4b5563",
+          "align": "center",
+          "fontSize": 14,
+          "padY": 14,
+          "padX": 24,
+          "bg": "",
+          "cardBg": "#fffbeb",
+          "cardBorder": "#f8e7d2",
+          "cardRadius": 12
+        }
+      },
+      {
+        "id": "4k1vs2a2",
+        "type": "button",
+        "props": {
+          "text": "Return to my cart",
+          "href": "https://",
+          "bg": "#d97706",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "atcuzvji",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

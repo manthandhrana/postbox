@@ -1,0 +1,171 @@
+{
+  "id": "business.company-announcement",
+  "name": "Company announcement",
+  "category": "business",
+  "description": "Share important news with numbers that matter",
+  "tags": [
+    "business",
+    "stats"
+  ],
+  "accent": "#1e40af",
+  "doc": {
+    "settings": {
+      "bg": "#e1e9fa",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#1e40af",
+      "preheader": "What changed this year, in a few numbers",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "a92my71c",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#1e40af",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "trcw9fuu",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Company update",
+          "image": "",
+          "bg": "#172554",
+          "bgImage": "",
+          "title": "A big step forward for all of us",
+          "subtitle": "What changed this year, in a few numbers",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#172554",
+          "align": "center",
+          "padY": 44,
+          "padX": 32
+        }
+      },
+      {
+        "id": "szsdsv9y",
+        "type": "stats",
+        "props": {
+          "items": [
+            {
+              "value": "3×",
+              "label": "Team growth"
+            },
+            {
+              "value": "12",
+              "label": "New cities"
+            },
+            {
+              "value": "98%",
+              "label": "Customer rating"
+            }
+          ],
+          "valueColor": "#1e40af",
+          "labelColor": "#6b7280",
+          "bg": "#eff6ff",
+          "dividers": true,
+          "padY": 26,
+          "padX": 24
+        }
+      },
+      {
+        "id": "8p9j4st3",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nNone of this would have been possible without you. Here is what it means for the months ahead.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "o8fzr1la",
+        "type": "list",
+        "props": {
+          "items": "New regional offices open in January\nExtended support hours for every customer\nMore product updates, shipped faster",
+          "marker": "✓",
+          "markerColor": "#1e40af",
+          "color": "",
+          "fontSize": 16,
+          "padY": 8,
+          "padX": 32
+        }
+      },
+      {
+        "id": "hhfog6q7",
+        "type": "button",
+        "props": {
+          "text": "Read the full story",
+          "href": "https://",
+          "bg": "#1e40af",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "lc275hww",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#1e40af",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "hk6olnsg",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

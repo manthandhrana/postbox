@@ -1,0 +1,147 @@
+{
+  "id": "business.business-proposal",
+  "name": "Business proposal",
+  "category": "business",
+  "description": "Send a clear proposal with scope, steps and price",
+  "tags": [
+    "business",
+    "letter"
+  ],
+  "accent": "#334155",
+  "doc": {
+    "settings": {
+      "bg": "#e6eaf0",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#334155",
+      "preheader": "A proposal for ",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "818timjq",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#334155",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "qyi2a9fa",
+        "type": "heading",
+        "props": {
+          "eyebrow": "Proposal",
+          "eyebrowColor": "#334155",
+          "text": "A proposal for {{company|your team}}",
+          "fontSize": 26,
+          "color": "#0f172a",
+          "align": "left",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "2sfdbab8",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nThank you for taking the time to speak with us. As discussed, here is a summary of how we would approach the project.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "evv3fwiv",
+        "type": "card",
+        "props": {
+          "eyebrow": "Investment",
+          "title": "₹1,85,000 fixed price",
+          "text": "Includes design, development, testing and 30 days of support after launch. Payment in three milestones.",
+          "buttonText": "Review full proposal",
+          "buttonUrl": "https://",
+          "accent": "#334155",
+          "bg": "#f1f5f9",
+          "border": "#d6d9dd",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#0f172a",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "rpt3vh6o",
+        "type": "list",
+        "props": {
+          "items": "Discovery and planning: week 1\nDesign and build: weeks 2–5\nTesting and launch: week 6",
+          "marker": "✓",
+          "markerColor": "#334155",
+          "color": "",
+          "fontSize": 16,
+          "padY": 8,
+          "padX": 32
+        }
+      },
+      {
+        "id": "feuds5s1",
+        "type": "button",
+        "props": {
+          "text": "Accept proposal",
+          "href": "https://",
+          "bg": "#334155",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "left",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "b23r3loz",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Business Development",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#334155",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "bshy6u1g",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

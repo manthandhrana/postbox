@@ -1,0 +1,37 @@
+# Render Blueprint for the Postbox API (the Express server in /server).
+# Render dashboard > New > Blueprint > pick this repository. Render reads this file and creates the service.
+services:
+  - type: web
+    name: postbox-api
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: server
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      # Render generates a long random secret once and keeps it.
+      - key: JWT_SECRET
+        generateValue: true
+      # Render runs the app behind its own proxy, so the real client IP is in X-Forwarded-For.
+      - key: TRUST_PROXY
+        value: "1"
+      # The Vercel URL of the frontend, e.g. https://postbox.vercel.app (comma separate several).
+      # Render asks for this value when the Blueprint is created.
+      - key: CLIENT_ORIGIN
+        sync: false
+    # The free plan has no persistent disk: usage counters, saved templates and uploaded images are reset
+    # whenever the service restarts or redeploys. On a paid plan, uncomment these lines to keep them:
+    # disk:
+    #   name: postbox-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
+    # and add this entry under envVars:
+    #   - key: DATA_DIR
+    #     value: /var/data

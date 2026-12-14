@@ -1,0 +1,153 @@
+{
+  "id": "education.interview-invitation",
+  "name": "Interview invitation",
+  "category": "education",
+  "description": "Invite a candidate with schedule and tips",
+  "tags": [
+    "education",
+    "invite"
+  ],
+  "accent": "#334155",
+  "doc": {
+    "settings": {
+      "bg": "#e6eaf0",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#334155",
+      "preheader": "Thank you for applying. You’ve been shortlisted.",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "qdsamc89",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#334155",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "center",
+          "line": true,
+          "links": [],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "1hew8f1a",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Interview invitation",
+          "image": "",
+          "bg": "#0f172a",
+          "bgImage": "",
+          "title": "We’d like to meet you",
+          "subtitle": "Thank you for applying. You’ve been shortlisted.",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#0f172a",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "c5a9df23",
+        "type": "text",
+        "props": {
+          "text": "Dear {{name|candidate}},\n\nWe were impressed by your application and would like to invite you to an interview. Please find the schedule below.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "4dogqk11",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Date",
+              "value": "Wednesday, 17 December"
+            },
+            {
+              "label": "Time",
+              "value": "2:00 PM IST"
+            },
+            {
+              "label": "Mode",
+              "value": "Video call (link below)"
+            },
+            {
+              "label": "Duration",
+              "value": "45 minutes"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#d6d9dd",
+          "fontSize": 15,
+          "boldLast": false,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "2g65y8x5",
+        "type": "list",
+        "props": {
+          "items": "Keep your CV and portfolio handy\nTest your camera and audio\nJoin 5 minutes early",
+          "marker": "→",
+          "markerColor": "#334155",
+          "color": "",
+          "fontSize": 16,
+          "padY": 8,
+          "padX": 32
+        }
+      },
+      {
+        "id": "v5z2dxbw",
+        "type": "button",
+        "props": {
+          "text": "Confirm interview slot",
+          "href": "https://",
+          "bg": "#334155",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "6lsus030",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "festival.new-year",
+  "name": "New Year wishes",
+  "category": "festival",
+  "description": "Welcome the new year with gratitude",
+  "tags": [
+    "festival",
+    "festive"
+  ],
+  "accent": "#1e40af",
+  "doc": {
+    "settings": {
+      "bg": "#e1e9fa",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#1e40af",
+      "preheader": "Here is to new beginnings and big dreams",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "lrsfil5k",
+        "type": "hero",
+        "props": {
+          "emoji": "🎆",
+          "eyebrow": "Welcome 2027",
+          "image": "",
+          "bg": "#172554",
+          "bgImage": "",
+          "title": "Happy New Year!",
+          "subtitle": "Here is to new beginnings and big dreams",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 38,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#172554",
+          "align": "center",
+          "padY": 64,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ovdkbex2",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nAs the year comes to a close, we want to say thank you. You made this year special for all of us.\n\nMay the new year bring you health, happiness and success in everything you do.",
+          "fontSize": 17,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "6nzt7ly7",
+        "type": "list",
+        "props": {
+          "items": "More time for what matters\nBig goals, achieved step by step\nGood health for you and your family",
+          "marker": "✓",
+          "markerColor": "#1e40af",
+          "color": "",
+          "fontSize": 16,
+          "padY": 8,
+          "padX": 32
+        }
+      },
+      {
+        "id": "he8nkkpj",
+        "type": "text",
+        "props": {
+          "text": "With warm wishes,\n**{{sender|Your Name}}**",
+          "fontSize": 16,
+          "lineHeight": 1.6,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "k967t0tu",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

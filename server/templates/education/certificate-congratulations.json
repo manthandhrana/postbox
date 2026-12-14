@@ -1,0 +1,105 @@
+{
+  "id": "education.certificate-congratulations",
+  "name": "Congratulations & certificate",
+  "category": "education",
+  "description": "Celebrate course completion",
+  "tags": [
+    "education",
+    "festive"
+  ],
+  "accent": "#b45309",
+  "doc": {
+    "settings": {
+      "bg": "#f6ecd0",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Georgia, Times New Roman, serif",
+      "textColor": "#1f2937",
+      "linkColor": "#b45309",
+      "preheader": "You did it. We are so proud of you.",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "mdzptqt6",
+        "type": "hero",
+        "props": {
+          "emoji": "🏆",
+          "eyebrow": "Course completed",
+          "image": "",
+          "bg": "#451a03",
+          "bgImage": "",
+          "title": "Congratulations, {{name|graduate}}!",
+          "subtitle": "You did it. We are so proud of you.",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 38,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#451a03",
+          "align": "center",
+          "padY": 64,
+          "padX": 32
+        }
+      },
+      {
+        "id": "g8dpcvto",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nYou have successfully completed the programme. Your dedication and hard work truly paid off.\n\nYour certificate is ready to download and share on LinkedIn.",
+          "fontSize": 17,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "2xrr03bs",
+        "type": "button",
+        "props": {
+          "text": "Download certificate",
+          "href": "https://",
+          "bg": "#b45309",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "w75g9mf9",
+        "type": "text",
+        "props": {
+          "text": "Proudly yours,\n**{{sender|Your Name}}**",
+          "fontSize": 16,
+          "lineHeight": 1.6,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "td6dbx6g",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

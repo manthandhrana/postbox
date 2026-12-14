@@ -1,0 +1,156 @@
+{
+  "id": "welcome.account-update",
+  "name": "Account activity notice",
+  "category": "welcome",
+  "description": "Notify users about a change to their account",
+  "tags": [
+    "welcome",
+    "receipt"
+  ],
+  "accent": "#334155",
+  "doc": {
+    "settings": {
+      "bg": "#e6eaf0",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#334155",
+      "preheader": "Your account was updated",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "hw9hp1tt",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#334155",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ufy16voo",
+        "type": "heading",
+        "props": {
+          "eyebrow": "Security notice",
+          "eyebrowColor": "#334155",
+          "text": "Your account was updated",
+          "fontSize": 30,
+          "color": "#0f172a",
+          "align": "left",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "sb3nxphr",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nWe are letting you know that a change was made to your account.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "xyvgoo09",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Account",
+              "value": "{{email|your account}}"
+            },
+            {
+              "label": "Change",
+              "value": "Password updated"
+            },
+            {
+              "label": "When",
+              "value": "Today, 10:42 AM IST"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#d6d9dd",
+          "fontSize": 15,
+          "boldLast": false,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "jx2qwuni",
+        "type": "card",
+        "props": {
+          "eyebrow": "Was this not you?",
+          "title": "Secure your account now",
+          "text": "Reply to this email right away and we will lock the account while we investigate.",
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "accent": "#334155",
+          "bg": "#f1f5f9",
+          "border": "#d6d9dd",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#0f172a",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ygmld8kx",
+        "type": "button",
+        "props": {
+          "text": "Review activity",
+          "href": "https://",
+          "bg": "#334155",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "9vt3jlao",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

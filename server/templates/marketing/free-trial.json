@@ -1,0 +1,162 @@
+{
+  "id": "marketing.free-trial",
+  "name": "Free trial onboarding",
+  "category": "marketing",
+  "description": "Help trial users get value in three steps",
+  "tags": [
+    "marketing",
+    "steps"
+  ],
+  "accent": "#4f46e5",
+  "doc": {
+    "settings": {
+      "bg": "#e9ecff",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#4f46e5",
+      "preheader": "Three steps to see results this week",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "nq0cufi6",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#4f46e5",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "0g4ix761",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Your free trial",
+          "image": "",
+          "bg": "#4f46e5",
+          "bgImage": "",
+          "title": "Your 14-day trial has started",
+          "subtitle": "Three steps to see results this week",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "Open my account",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#4f46e5",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "jib4esg3",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nWelcome! Your trial is active and every feature is unlocked. Here is the fastest way to get value.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "00eg3duy",
+        "type": "steps",
+        "props": {
+          "items": [
+            {
+              "title": "Add your first project",
+              "text": "Import your data or start from a template."
+            },
+            {
+              "title": "Invite your team",
+              "text": "Collaboration is free during the trial."
+            },
+            {
+              "title": "Set up your first report",
+              "text": "See your numbers in one place."
+            }
+          ],
+          "accent": "#4f46e5",
+          "numberColor": "#ffffff",
+          "titleColor": "#312e81",
+          "textColor": "",
+          "padY": 10,
+          "padX": 32
+        }
+      },
+      {
+        "id": "7920eclp",
+        "type": "card",
+        "props": {
+          "eyebrow": "We are here",
+          "title": "Want a guided walkthrough?",
+          "text": "Book a free 15-minute call and we will set everything up with you.",
+          "buttonText": "Book a call",
+          "buttonUrl": "https://",
+          "accent": "#4f46e5",
+          "bg": "#eef2ff",
+          "border": "#dcdafa",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#312e81",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "tnhe1vq7",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#4f46e5",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "qfwjaprz",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

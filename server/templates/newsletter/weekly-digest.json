@@ -1,0 +1,198 @@
+{
+  "id": "newsletter.weekly-digest",
+  "name": "Weekly digest",
+  "category": "newsletter",
+  "description": "Three stories and a quick-reads list",
+  "tags": [
+    "newsletter",
+    "digest"
+  ],
+  "accent": "#334155",
+  "doc": {
+    "settings": {
+      "bg": "#e6eaf0",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#334155",
+      "preheader": "The Weekly: what you may have missed",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "fnz6q17k",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#334155",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "qsopgltq",
+        "type": "heading",
+        "props": {
+          "eyebrow": "This week",
+          "eyebrowColor": "#334155",
+          "text": "The Weekly: what you may have missed",
+          "fontSize": 28,
+          "color": "#0f172a",
+          "align": "left",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "deox9ygb",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nHere are the three stories worth your time this week, plus a few quick reads.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "u07d7g1x",
+        "type": "card",
+        "props": {
+          "eyebrow": "Feature",
+          "title": "Why small teams ship faster",
+          "text": "Fewer meetings, clearer ownership and smaller releases. Here is what we learned.",
+          "buttonText": "Read story",
+          "buttonUrl": "https://",
+          "accent": "#334155",
+          "bg": "#f1f5f9",
+          "border": "#d6d9dd",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#0f172a",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "k817lb6a",
+        "type": "card",
+        "props": {
+          "eyebrow": "How-to",
+          "title": "A simple weekly planning ritual",
+          "text": "Ten minutes every Monday can save you hours. Steal our template.",
+          "buttonText": "Read story",
+          "buttonUrl": "https://",
+          "accent": "#334155",
+          "bg": "#f1f5f9",
+          "border": "#d6d9dd",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#0f172a",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "yvpt8sjd",
+        "type": "card",
+        "props": {
+          "eyebrow": "Interview",
+          "title": "Building in public: 12 months in",
+          "text": "A founder shares honest numbers, mistakes and what comes next.",
+          "buttonText": "Read story",
+          "buttonUrl": "https://",
+          "accent": "#334155",
+          "bg": "#f1f5f9",
+          "border": "#d6d9dd",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#0f172a",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "vwsuco0j",
+        "type": "list",
+        "props": {
+          "items": "Five tools worth trying this month\nA free guide to better presentations\nPodcast: the future of work",
+          "marker": "•",
+          "markerColor": "#334155",
+          "color": "",
+          "fontSize": 16,
+          "padY": 8,
+          "padX": 32
+        }
+      },
+      {
+        "id": "krho4w12",
+        "type": "button",
+        "props": {
+          "text": "Visit the blog",
+          "href": "https://",
+          "bg": "#334155",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "eqran737",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#334155",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "tu06qo6i",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

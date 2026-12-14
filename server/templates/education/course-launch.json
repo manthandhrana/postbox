@@ -1,0 +1,175 @@
+{
+  "id": "education.course-launch",
+  "name": "Course launch",
+  "category": "education",
+  "description": "Announce a new course with benefits",
+  "tags": [
+    "education",
+    "heroFeatures"
+  ],
+  "accent": "#4f46e5",
+  "doc": {
+    "settings": {
+      "bg": "#e9ecff",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#4f46e5",
+      "preheader": "8 weeks · live mentors · job-ready projects",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "ca65exgc",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#4f46e5",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "1ajmrjhj",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "New course",
+          "image": "",
+          "bg": "#4f46e5",
+          "bgImage": "",
+          "title": "Learn Data Analytics from scratch",
+          "subtitle": "8 weeks · live mentors · job-ready projects",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "Enrol now",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#4f46e5",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "mrwyoyzs",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nOur newest course is open for enrolment. Whether you are a beginner or switching careers, we will guide you step by step.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "txb2mlvg",
+        "type": "columns",
+        "props": {
+          "items": [
+            {
+              "emoji": "👩‍🏫",
+              "image": "",
+              "title": "Live mentors",
+              "text": "Weekly doubt-clearing sessions."
+            },
+            {
+              "emoji": "🧪",
+              "image": "",
+              "title": "Real projects",
+              "text": "Build a portfolio you can show."
+            },
+            {
+              "emoji": "🎓",
+              "image": "",
+              "title": "Certificate",
+              "text": "Recognised by hiring partners."
+            }
+          ],
+          "titleColor": "#312e81",
+          "textColor": "#4b5563",
+          "align": "center",
+          "fontSize": 14,
+          "padY": 14,
+          "padX": 24,
+          "bg": "",
+          "cardBg": "#eef2ff",
+          "cardBorder": "#dfdefa",
+          "cardRadius": 12
+        }
+      },
+      {
+        "id": "2bla3aoi",
+        "type": "spacer",
+        "props": {
+          "height": 12
+        }
+      },
+      {
+        "id": "n2bu223y",
+        "type": "testimonial",
+        "props": {
+          "text": "I got my first analyst job two months after finishing the course.",
+          "name": "Sneha K.",
+          "role": "Alumna",
+          "avatar": "",
+          "stars": true,
+          "accent": "#4f46e5",
+          "bg": "#eef2ff",
+          "border": "#dcdafa",
+          "radius": 14,
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "s80wulro",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#4f46e5",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "78njohod",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

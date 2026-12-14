@@ -1,0 +1,149 @@
+{
+  "id": "events.networking-meetup",
+  "name": "Networking meetup",
+  "category": "events",
+  "description": "Invite your community to an evening meetup",
+  "tags": [
+    "events",
+    "invite"
+  ],
+  "accent": "#4f46e5",
+  "doc": {
+    "settings": {
+      "bg": "#e9ecff",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#4f46e5",
+      "preheader": "Meet people who are building things you care about",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "21tswa6o",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#4f46e5",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "center",
+          "line": true,
+          "links": [],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "z7o8odf1",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Community meetup",
+          "image": "",
+          "bg": "#4f46e5",
+          "bgImage": "",
+          "title": "Founders & Builders Evening",
+          "subtitle": "Meet people who are building things you care about",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#4f46e5",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "2b8d8par",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nJoin us for an informal evening of short talks and great conversations. Snacks and drinks are on us.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "yuo0t0n7",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Date",
+              "value": "Friday, 19 December"
+            },
+            {
+              "label": "Time",
+              "value": "6:00 PM – 9:00 PM"
+            },
+            {
+              "label": "Venue",
+              "value": "Co-working hub, Bengaluru"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#dcdafa",
+          "fontSize": 15,
+          "boldLast": false,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ay23qmhr",
+        "type": "list",
+        "props": {
+          "items": "Three lightning talks\nOpen networking\nDemo corner for your project",
+          "marker": "→",
+          "markerColor": "#4f46e5",
+          "color": "",
+          "fontSize": 16,
+          "padY": 8,
+          "padX": 32
+        }
+      },
+      {
+        "id": "trtnsq9b",
+        "type": "button",
+        "props": {
+          "text": "Join the meetup",
+          "href": "https://",
+          "bg": "#4f46e5",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "hjbfzqag",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

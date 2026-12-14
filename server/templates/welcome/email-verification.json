@@ -1,0 +1,120 @@
+{
+  "id": "welcome.email-verification",
+  "name": "Verify your email",
+  "category": "welcome",
+  "description": "A single clear call to verify an address",
+  "tags": [
+    "welcome",
+    "card"
+  ],
+  "accent": "#0284c7",
+  "doc": {
+    "settings": {
+      "bg": "#e0f1fb",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#0284c7",
+      "preheader": "Verify your email address",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "z50hlcfg",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#0284c7",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "center",
+          "line": true,
+          "links": [],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "z0f6nbg7",
+        "type": "heading",
+        "props": {
+          "eyebrow": "",
+          "eyebrowColor": "#0284c7",
+          "text": "Verify your email address",
+          "fontSize": 28,
+          "color": "#0c4a6e",
+          "align": "center",
+          "padY": 26,
+          "padX": 32
+        }
+      },
+      {
+        "id": "k0lp8jut",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nThanks for signing up! Please confirm that this is your email address so we can finish setting up your account.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "center",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "0rwlhabm",
+        "type": "button",
+        "props": {
+          "text": "Verify my email",
+          "href": "https://",
+          "bg": "#0284c7",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "wdmeibsf",
+        "type": "card",
+        "props": {
+          "eyebrow": "Didn’t sign up?",
+          "title": "You can safely ignore this email",
+          "text": "Nothing will happen unless you click the button above.",
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "accent": "#0284c7",
+          "bg": "#f0f9ff",
+          "border": "#cce6f4",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#0c4a6e",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "0ewpro3h",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

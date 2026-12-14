@@ -1,0 +1,101 @@
+{
+  "id": "festival.diwali",
+  "name": "Diwali greetings",
+  "category": "festival",
+  "description": "Warm wishes for the festival of lights",
+  "tags": [
+    "festival",
+    "festive"
+  ],
+  "accent": "#ea580c",
+  "doc": {
+    "settings": {
+      "bg": "#fde9d6",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Georgia, Times New Roman, serif",
+      "textColor": "#1f2937",
+      "linkColor": "#ea580c",
+      "preheader": "May the festival of lights fill your life with joy",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "qu2iyf5j",
+        "type": "hero",
+        "props": {
+          "emoji": "🪔",
+          "eyebrow": "Shubh Deepavali",
+          "image": "",
+          "bg": "#7c2d12",
+          "bgImage": "",
+          "title": "Happy Diwali!",
+          "subtitle": "May the festival of lights fill your life with joy",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 38,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#7c2d12",
+          "align": "center",
+          "padY": 64,
+          "padX": 32
+        }
+      },
+      {
+        "id": "4bp5hola",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nMay the lamps of Diwali brighten your home and your heart. Wishing you and your family happiness, prosperity and good health.\n\nThank you for being a valued part of our journey this year.",
+          "fontSize": 17,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ep3a56zl",
+        "type": "quote",
+        "props": {
+          "text": "Light a lamp of hope, joy and togetherness.",
+          "author": "Team {{sender|Your Company}} · With love",
+          "color": "",
+          "accent": "#ea580c",
+          "fontSize": 19,
+          "padY": 16,
+          "padX": 32
+        }
+      },
+      {
+        "id": "1rqth210",
+        "type": "text",
+        "props": {
+          "text": "With warm wishes,\n**{{sender|Your Name}}**",
+          "fontSize": 16,
+          "lineHeight": 1.6,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "p5i8deie",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

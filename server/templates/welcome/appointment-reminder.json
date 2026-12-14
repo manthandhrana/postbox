@@ -1,0 +1,149 @@
+{
+  "id": "welcome.appointment-reminder",
+  "name": "Appointment reminder",
+  "category": "welcome",
+  "description": "Remind someone of an upcoming appointment",
+  "tags": [
+    "welcome",
+    "invite"
+  ],
+  "accent": "#0d9488",
+  "doc": {
+    "settings": {
+      "bg": "#dff5f1",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#0d9488",
+      "preheader": "We are looking forward to seeing you",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "7ckt1oeq",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#0d9488",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "center",
+          "line": true,
+          "links": [],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "jy8lvbz3",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Reminder",
+          "image": "",
+          "bg": "#0d9488",
+          "bgImage": "",
+          "title": "Your appointment is tomorrow",
+          "subtitle": "We are looking forward to seeing you",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#0d9488",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "g94o9bb1",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nThis is a friendly reminder about your upcoming appointment. Please arrive 10 minutes early.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "l2gqjxpv",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Date",
+              "value": "Tuesday, 16 December"
+            },
+            {
+              "label": "Time",
+              "value": "5:30 PM"
+            },
+            {
+              "label": "Where",
+              "value": "Clinic address, City"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#cfeae7",
+          "fontSize": 15,
+          "boldLast": false,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "y0gp1va0",
+        "type": "list",
+        "props": {
+          "items": "Bring a valid photo ID\nCarry any previous reports\nReply to this email to reschedule",
+          "marker": "→",
+          "markerColor": "#0d9488",
+          "color": "",
+          "fontSize": 16,
+          "padY": 8,
+          "padX": 32
+        }
+      },
+      {
+        "id": "jkqsqce5",
+        "type": "button",
+        "props": {
+          "text": "Reschedule",
+          "href": "https://",
+          "bg": "#0d9488",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "9fn1i8ts",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

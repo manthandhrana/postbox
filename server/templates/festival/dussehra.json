@@ -1,0 +1,88 @@
+{
+  "id": "festival.dussehra",
+  "name": "Happy Dussehra",
+  "category": "festival",
+  "description": "Wishes for the victory of good over evil",
+  "tags": [
+    "festival",
+    "festive"
+  ],
+  "accent": "#b45309",
+  "doc": {
+    "settings": {
+      "bg": "#f6ecd0",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Georgia, Times New Roman, serif",
+      "textColor": "#1f2937",
+      "linkColor": "#b45309",
+      "preheader": "May good always triumph over evil",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "gri6l7pn",
+        "type": "hero",
+        "props": {
+          "emoji": "🏹",
+          "eyebrow": "Vijayadashami",
+          "image": "",
+          "bg": "#451a03",
+          "bgImage": "",
+          "title": "Happy Dussehra!",
+          "subtitle": "May good always triumph over evil",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 38,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#451a03",
+          "align": "center",
+          "padY": 64,
+          "padX": 32
+        }
+      },
+      {
+        "id": "6qogr9h1",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nOn this auspicious day, we wish you strength, courage and success in everything you do. May the spirit of Dussehra bring happiness to your home.",
+          "fontSize": 17,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "siryze7h",
+        "type": "text",
+        "props": {
+          "text": "With warm wishes,\n**{{sender|Your Name}}**",
+          "fontSize": 16,
+          "lineHeight": 1.6,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "z6nfq2c4",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

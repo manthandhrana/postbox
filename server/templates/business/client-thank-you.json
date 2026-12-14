@@ -1,0 +1,175 @@
+{
+  "id": "business.client-thank-you",
+  "name": "Client thank you",
+  "category": "business",
+  "description": "Show appreciation after finishing a project",
+  "tags": [
+    "business",
+    "heroFeatures"
+  ],
+  "accent": "#059669",
+  "doc": {
+    "settings": {
+      "bg": "#e3f6ec",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#059669",
+      "preheader": "Your trust means a lot to our whole team",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "n2yybdcy",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#059669",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ivnjccop",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Thank you",
+          "image": "",
+          "bg": "#059669",
+          "bgImage": "",
+          "title": "It was a pleasure working with you",
+          "subtitle": "Your trust means a lot to our whole team",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "Share your feedback",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#059669",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ycvmjpxs",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nNow that the project is complete, we wanted to say a heartfelt thank you. It was a real pleasure to build this together.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "pjowhu8y",
+        "type": "columns",
+        "props": {
+          "items": [
+            {
+              "emoji": "🤝",
+              "image": "",
+              "title": "Stay in touch",
+              "text": "We are always one message away."
+            },
+            {
+              "emoji": "🛠️",
+              "image": "",
+              "title": "Free support",
+              "text": "30 days of help after launch."
+            },
+            {
+              "emoji": "⭐",
+              "image": "",
+              "title": "Share feedback",
+              "text": "Tell us what we can improve."
+            }
+          ],
+          "titleColor": "#064e3b",
+          "textColor": "#4b5563",
+          "align": "center",
+          "fontSize": 14,
+          "padY": 14,
+          "padX": 24,
+          "bg": "",
+          "cardBg": "#ecfdf5",
+          "cardBorder": "#d2ece4",
+          "cardRadius": 12
+        }
+      },
+      {
+        "id": "zhwsi8qh",
+        "type": "spacer",
+        "props": {
+          "height": 12
+        }
+      },
+      {
+        "id": "1mqz4l49",
+        "type": "testimonial",
+        "props": {
+          "text": "Professional, fast and a joy to work with. We would hire them again without hesitation.",
+          "name": "Priya Sharma",
+          "role": "Founder, Example Co.",
+          "avatar": "",
+          "stars": true,
+          "accent": "#059669",
+          "bg": "#ecfdf5",
+          "border": "#cdeae1",
+          "radius": 14,
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "zr2q5v05",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#059669",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "dmf6kvw7",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "business.follow-up",
+  "name": "Follow-up after a call",
+  "category": "business",
+  "description": "Recap a conversation and propose next steps",
+  "tags": [
+    "business",
+    "letter"
+  ],
+  "accent": "#4f46e5",
+  "doc": {
+    "settings": {
+      "bg": "#e9ecff",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#4f46e5",
+      "preheader": "Great speaking with you today",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "6y9jo34q",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#4f46e5",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "xn33883i",
+        "type": "heading",
+        "props": {
+          "eyebrow": "Following up",
+          "eyebrowColor": "#4f46e5",
+          "text": "Great speaking with you today",
+          "fontSize": 26,
+          "color": "#312e81",
+          "align": "left",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "x1ldi5cf",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nThank you for your time earlier. I wanted to summarise what we discussed so we are on the same page.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ms4yqzxs",
+        "type": "list",
+        "props": {
+          "items": "You are looking to cut manual reporting time\nWe will share a short demo and sample report\nDecision expected by the end of the month",
+          "marker": "✓",
+          "markerColor": "#4f46e5",
+          "color": "",
+          "fontSize": 16,
+          "padY": 8,
+          "padX": 32
+        }
+      },
+      {
+        "id": "k6fq0brm",
+        "type": "button",
+        "props": {
+          "text": "Book a follow-up call",
+          "href": "https://",
+          "bg": "#4f46e5",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "left",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "n0gtwmb7",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Account Manager",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#4f46e5",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "pxu7j9th",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

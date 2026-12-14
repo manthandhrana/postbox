@@ -1,0 +1,136 @@
+{
+  "id": "events.wedding-invitation",
+  "name": "Wedding invitation",
+  "category": "events",
+  "description": "An elegant invitation with date and venue",
+  "tags": [
+    "events",
+    "invite"
+  ],
+  "accent": "#e11d48",
+  "doc": {
+    "settings": {
+      "bg": "#fde8ec",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Georgia, Times New Roman, serif",
+      "textColor": "#1f2937",
+      "linkColor": "#e11d48",
+      "preheader": "request the pleasure of your company at their wedding",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "r22yapzb",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#e11d48",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "center",
+          "line": true,
+          "links": [],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "hn3cdark",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Together with their families",
+          "image": "",
+          "bg": "#881337",
+          "bgImage": "",
+          "title": "Aarav & Meera",
+          "subtitle": "request the pleasure of your company at their wedding",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#881337",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ccz87yxk",
+        "type": "text",
+        "props": {
+          "text": "Dear {{name|friend}},\n\nWith joy in our hearts we invite you to celebrate our wedding. Your presence and blessings will make the day truly special.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "0zlvhfoe",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Date",
+              "value": "Sunday, 8 February 2027"
+            },
+            {
+              "label": "Time",
+              "value": "6:30 PM onwards"
+            },
+            {
+              "label": "Venue",
+              "value": "The Grand Lawn, Jaipur"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#f9d2da",
+          "fontSize": 15,
+          "boldLast": false,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ppnqn4qq",
+        "type": "button",
+        "props": {
+          "text": "RSVP",
+          "href": "https://",
+          "bg": "#e11d48",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "dwzeo07b",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

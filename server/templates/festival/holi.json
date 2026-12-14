@@ -1,0 +1,101 @@
+{
+  "id": "festival.holi",
+  "name": "Happy Holi",
+  "category": "festival",
+  "description": "A colourful greeting for Holi",
+  "tags": [
+    "festival",
+    "festive"
+  ],
+  "accent": "#db2777",
+  "doc": {
+    "settings": {
+      "bg": "#fbe3ef",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#db2777",
+      "preheader": "May your life be as colourful as the festival",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "pqnvnso6",
+        "type": "hero",
+        "props": {
+          "emoji": "🎨",
+          "eyebrow": "Festival of colours",
+          "image": "",
+          "bg": "#db2777",
+          "bgImage": "",
+          "title": "Happy Holi!",
+          "subtitle": "May your life be as colourful as the festival",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 38,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#db2777",
+          "align": "center",
+          "padY": 64,
+          "padX": 32
+        }
+      },
+      {
+        "id": "45pey0cc",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nLet the colours of Holi spread happiness and love in your life. Wishing you and your family a safe, joyful and colourful celebration.",
+          "fontSize": 17,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "m876ijvd",
+        "type": "list",
+        "props": {
+          "items": "Play safe with skin-friendly colours\nShare sweets and smiles\nForgive, forget and celebrate",
+          "marker": "✓",
+          "markerColor": "#db2777",
+          "color": "",
+          "fontSize": 16,
+          "padY": 8,
+          "padX": 32
+        }
+      },
+      {
+        "id": "66a11j2e",
+        "type": "text",
+        "props": {
+          "text": "With warm wishes,\n**{{sender|Your Name}}**",
+          "fontSize": 16,
+          "lineHeight": 1.6,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "gvtdmfat",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

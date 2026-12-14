@@ -1,0 +1,7 @@
+{
+  "id": "newsletter",
+  "label": "Newsletters",
+  "icon": "📰",
+  "order": 3,
+  "description": "Digests, roundups and founder letters"
+}

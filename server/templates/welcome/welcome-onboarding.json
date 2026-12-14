@@ -1,0 +1,162 @@
+{
+  "id": "welcome.welcome-onboarding",
+  "name": "Welcome & get started",
+  "category": "welcome",
+  "description": "Greet a new user with three first steps",
+  "tags": [
+    "welcome",
+    "steps"
+  ],
+  "accent": "#4f46e5",
+  "doc": {
+    "settings": {
+      "bg": "#e9ecff",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#4f46e5",
+      "preheader": "Your account is ready. Here is how to get started.",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "8kjv84t9",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#4f46e5",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "wwyrwily",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Welcome aboard",
+          "image": "",
+          "bg": "#4f46e5",
+          "bgImage": "",
+          "title": "Welcome, {{name|friend}}! 🎉",
+          "subtitle": "Your account is ready. Here is how to get started.",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "Get started",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#4f46e5",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "u1rgugrq",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nWe are so happy you joined us. Follow these three simple steps to get value on day one.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "i9lye8vl",
+        "type": "steps",
+        "props": {
+          "items": [
+            {
+              "title": "Complete your profile",
+              "text": "It takes under two minutes."
+            },
+            {
+              "title": "Connect your tools",
+              "text": "Bring your data in with one click."
+            },
+            {
+              "title": "Launch your first project",
+              "text": "We will guide you the whole way."
+            }
+          ],
+          "accent": "#4f46e5",
+          "numberColor": "#ffffff",
+          "titleColor": "#312e81",
+          "textColor": "",
+          "padY": 10,
+          "padX": 32
+        }
+      },
+      {
+        "id": "shu8f8oc",
+        "type": "card",
+        "props": {
+          "eyebrow": "Need a hand?",
+          "title": "We’re here to help",
+          "text": "Reply to this email any time. A real person will answer.",
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "accent": "#4f46e5",
+          "bg": "#eef2ff",
+          "border": "#dcdafa",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#312e81",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "tknu5zrf",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#4f46e5",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "9qm36as8",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

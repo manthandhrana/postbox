@@ -1,0 +1,149 @@
+{
+  "id": "events.workshop-registration",
+  "name": "Workshop registration",
+  "category": "events",
+  "description": "Open registrations for a hands-on workshop",
+  "tags": [
+    "events",
+    "invite"
+  ],
+  "accent": "#0d9488",
+  "doc": {
+    "settings": {
+      "bg": "#dff5f1",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#0d9488",
+      "preheader": "Small group. Real project. Take it home.",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "jcwewame",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#0d9488",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "center",
+          "line": true,
+          "links": [],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "d1z2ryv1",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Hands-on workshop",
+          "image": "",
+          "bg": "#0d9488",
+          "bgImage": "",
+          "title": "Design your first product in a day",
+          "subtitle": "Small group. Real project. Take it home.",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#0d9488",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "e9dvqbxn",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nLearn by building. In this one-day workshop you will go from idea to a clickable prototype with guidance from industry mentors.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "moktqh60",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Date",
+              "value": "Saturday, 10 January"
+            },
+            {
+              "label": "Time",
+              "value": "10:00 AM – 5:00 PM"
+            },
+            {
+              "label": "Seats",
+              "value": "Only 25, first come first served"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#cfeae7",
+          "fontSize": 15,
+          "boldLast": false,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "c8uo4ck0",
+        "type": "list",
+        "props": {
+          "items": "Understand your user in one hour\nSketch and test three ideas\nBuild and present your prototype",
+          "marker": "→",
+          "markerColor": "#0d9488",
+          "color": "",
+          "fontSize": 16,
+          "padY": 8,
+          "padX": 32
+        }
+      },
+      {
+        "id": "388dvjy4",
+        "type": "button",
+        "props": {
+          "text": "Reserve my seat",
+          "href": "https://",
+          "bg": "#0d9488",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "koyzieh3",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

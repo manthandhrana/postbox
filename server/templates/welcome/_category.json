@@ -1,0 +1,7 @@
+{
+  "id": "welcome",
+  "label": "Welcome & Notifications",
+  "icon": "👋",
+  "order": 8,
+  "description": "Onboarding, verification, surveys and reminders"
+}

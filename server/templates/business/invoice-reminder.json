@@ -1,0 +1,160 @@
+{
+  "id": "business.invoice-reminder",
+  "name": "Payment reminder",
+  "category": "business",
+  "description": "A polite reminder with invoice details",
+  "tags": [
+    "business",
+    "receipt"
+  ],
+  "accent": "#d97706",
+  "doc": {
+    "settings": {
+      "bg": "#fdf1d6",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#d97706",
+      "preheader": "Invoice INV-1042 is due soon",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "b2tbf94t",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#d97706",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "aakl52z9",
+        "type": "heading",
+        "props": {
+          "eyebrow": "Payment reminder",
+          "eyebrowColor": "#d97706",
+          "text": "Invoice INV-1042 is due soon",
+          "fontSize": 30,
+          "color": "#78350f",
+          "align": "left",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "3eg3eqe9",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nThis is a friendly reminder that the invoice below is due on **15 December**. If you have already paid, please ignore this message.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "7zf0lwlm",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Invoice number",
+              "value": "INV-1042"
+            },
+            {
+              "label": "Issue date",
+              "value": "1 December 2026"
+            },
+            {
+              "label": "Due date",
+              "value": "15 December 2026"
+            },
+            {
+              "label": "Amount due",
+              "value": "₹24,500"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#f7e4cd",
+          "fontSize": 15,
+          "boldLast": true,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "gereec1n",
+        "type": "card",
+        "props": {
+          "eyebrow": "Need help?",
+          "title": "Questions about this invoice?",
+          "text": "Reply to this email and our accounts team will get back to you within one working day.",
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "accent": "#d97706",
+          "bg": "#fffbeb",
+          "border": "#f7e4cd",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#78350f",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "fqfn01dp",
+        "type": "button",
+        "props": {
+          "text": "Pay now",
+          "href": "https://",
+          "bg": "#d97706",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "dqsqk1i9",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

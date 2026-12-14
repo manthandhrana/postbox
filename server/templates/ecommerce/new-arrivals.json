@@ -1,0 +1,158 @@
+{
+  "id": "ecommerce.new-arrivals",
+  "name": "New arrivals",
+  "category": "ecommerce",
+  "description": "Show off a fresh collection",
+  "tags": [
+    "ecommerce",
+    "heroFeatures"
+  ],
+  "accent": "#db2777",
+  "doc": {
+    "settings": {
+      "bg": "#fbe3ef",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#db2777",
+      "preheader": "Fresh styles, fresh colours, just for you",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "sy8qz6mp",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#db2777",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "qr1jvkgp",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Just landed",
+          "image": "",
+          "bg": "#db2777",
+          "bgImage": "",
+          "title": "The new season collection",
+          "subtitle": "Fresh styles, fresh colours, just for you",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "Explore the collection",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#db2777",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "nu5qke7v",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nOur latest collection is finally here. Be the first to explore the pieces everyone will be talking about.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "i9tn2r50",
+        "type": "columns",
+        "props": {
+          "items": [
+            {
+              "emoji": "👚",
+              "image": "",
+              "title": "Everyday",
+              "text": "Soft, easy-to-wear basics."
+            },
+            {
+              "emoji": "✨",
+              "image": "",
+              "title": "Festive",
+              "text": "Statement pieces for celebrations."
+            },
+            {
+              "emoji": "🎒",
+              "image": "",
+              "title": "Accessories",
+              "text": "Finish every look."
+            }
+          ],
+          "titleColor": "#831843",
+          "textColor": "#4b5563",
+          "align": "center",
+          "fontSize": 14,
+          "padY": 14,
+          "padX": 24,
+          "bg": "",
+          "cardBg": "#fdf2f8",
+          "cardBorder": "#f9d8e7",
+          "cardRadius": 12
+        }
+      },
+      {
+        "id": "mz71fzai",
+        "type": "spacer",
+        "props": {
+          "height": 12
+        }
+      },
+      {
+        "id": "iqktzclm",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#db2777",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "e5aip5xa",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

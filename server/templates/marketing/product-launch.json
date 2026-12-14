@@ -1,0 +1,175 @@
+{
+  "id": "marketing.product-launch",
+  "name": "Product launch",
+  "category": "marketing",
+  "description": "Announce a new product with three highlights",
+  "tags": [
+    "marketing",
+    "heroFeatures"
+  ],
+  "accent": "#7c3aed",
+  "doc": {
+    "settings": {
+      "bg": "#ece6fd",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#7c3aed",
+      "preheader": "Faster, simpler and built around how you actually work",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "lr9dbf1u",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#7c3aed",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "8febu4cs",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Now available",
+          "image": "",
+          "bg": "#7c3aed",
+          "bgImage": "",
+          "title": "Meet the all-new Studio 2.0",
+          "subtitle": "Faster, simpler and built around how you actually work",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "See what’s new",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#7c3aed",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "s8mz4qan",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nWe have spent the last year listening to you. Today we are proud to share what we built.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "70e9vy3a",
+        "type": "columns",
+        "props": {
+          "items": [
+            {
+              "emoji": "⚡",
+              "image": "",
+              "title": "Twice as fast",
+              "text": "Open projects in seconds."
+            },
+            {
+              "emoji": "🎨",
+              "image": "",
+              "title": "Beautiful tools",
+              "text": "A cleaner, calmer workspace."
+            },
+            {
+              "emoji": "🔒",
+              "image": "",
+              "title": "Private by design",
+              "text": "Your data stays yours."
+            }
+          ],
+          "titleColor": "#4c1d95",
+          "textColor": "#4b5563",
+          "align": "center",
+          "fontSize": 14,
+          "padY": 14,
+          "padX": 24,
+          "bg": "",
+          "cardBg": "#f5f3ff",
+          "cardBorder": "#e7dcfc",
+          "cardRadius": 12
+        }
+      },
+      {
+        "id": "8cuxiy3w",
+        "type": "spacer",
+        "props": {
+          "height": 12
+        }
+      },
+      {
+        "id": "qmzvxpsy",
+        "type": "testimonial",
+        "props": {
+          "text": "The new version saves our team hours every single week.",
+          "name": "Rahul Verma",
+          "role": "Product Lead, Acme",
+          "avatar": "",
+          "stars": true,
+          "accent": "#7c3aed",
+          "bg": "#f5f3ff",
+          "border": "#e5d8fb",
+          "radius": 14,
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "q0blapp8",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#7c3aed",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "1ug44v90",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

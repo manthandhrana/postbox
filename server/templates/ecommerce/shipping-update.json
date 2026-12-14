@@ -1,0 +1,161 @@
+{
+  "id": "ecommerce.shipping-update",
+  "name": "Shipping update",
+  "category": "ecommerce",
+  "description": "Tell customers their parcel is on the way",
+  "tags": [
+    "ecommerce",
+    "receipt"
+  ],
+  "accent": "#0284c7",
+  "doc": {
+    "settings": {
+      "bg": "#e0f1fb",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#0284c7",
+      "preheader": "Your order has shipped 🚚",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "ib9rqau3",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#0284c7",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "0hzqwguv",
+        "type": "heading",
+        "props": {
+          "eyebrow": "On its way",
+          "eyebrowColor": "#0284c7",
+          "text": "Your order has shipped 🚚",
+          "fontSize": 30,
+          "color": "#0c4a6e",
+          "align": "left",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "tsryz0wt",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nGood news! Your package left our warehouse and is on its way to you.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "iwrlyow9",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Carrier",
+              "value": "Blue Express"
+            },
+            {
+              "label": "Tracking number",
+              "value": "BX 4829 1193"
+            },
+            {
+              "label": "Estimated delivery",
+              "value": "Thursday, 11 December"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#cce6f4",
+          "fontSize": 15,
+          "boldLast": true,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "8suufx4j",
+        "type": "steps",
+        "props": {
+          "items": [
+            {
+              "title": "Shipped",
+              "text": "Left our warehouse today."
+            },
+            {
+              "title": "Out for delivery",
+              "text": "The courier will call before arriving."
+            },
+            {
+              "title": "Delivered",
+              "text": "Please keep your phone handy."
+            }
+          ],
+          "accent": "#0284c7",
+          "numberColor": "#ffffff",
+          "titleColor": "#0c4a6e",
+          "textColor": "",
+          "padY": 10,
+          "padX": 32
+        }
+      },
+      {
+        "id": "hkx440j9",
+        "type": "button",
+        "props": {
+          "text": "Track my package",
+          "href": "https://",
+          "bg": "#0284c7",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ezu0q0mr",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

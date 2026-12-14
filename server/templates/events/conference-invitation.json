@@ -1,0 +1,162 @@
+{
+  "id": "events.conference-invitation",
+  "name": "Conference invitation",
+  "category": "events",
+  "description": "Invite people to a multi-speaker event",
+  "tags": [
+    "events",
+    "invite"
+  ],
+  "accent": "#1e40af",
+  "doc": {
+    "settings": {
+      "bg": "#e1e9fa",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#1e40af",
+      "preheader": "Two days. 40 speakers. One big conversation.",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "21id1e7n",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#1e40af",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "center",
+          "line": true,
+          "links": [],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "z7clfmhw",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Annual summit 2027",
+          "image": "",
+          "bg": "#172554",
+          "bgImage": "",
+          "title": "Future of Work Summit",
+          "subtitle": "Two days. 40 speakers. One big conversation.",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#172554",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "samq0dkp",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nYou are invited to join leaders, founders and builders for two days of talks, workshops and networking.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "3qex3yr7",
+        "type": "table",
+        "props": {
+          "rows": [
+            {
+              "label": "Dates",
+              "value": "20–21 January 2027"
+            },
+            {
+              "label": "Venue",
+              "value": "Convention Centre, Mumbai"
+            },
+            {
+              "label": "Tickets",
+              "value": "Early bird until 31 December"
+            }
+          ],
+          "labelColor": "#6b7280",
+          "valueColor": "",
+          "border": "#d2d9ef",
+          "fontSize": 15,
+          "boldLast": false,
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "iin2pkyj",
+        "type": "stats",
+        "props": {
+          "items": [
+            {
+              "value": "40",
+              "label": "Speakers"
+            },
+            {
+              "value": "1,200",
+              "label": "Attendees"
+            },
+            {
+              "value": "2",
+              "label": "Days"
+            }
+          ],
+          "valueColor": "#1e40af",
+          "labelColor": "#6b7280",
+          "bg": "#eff6ff",
+          "dividers": true,
+          "padY": 26,
+          "padX": 24
+        }
+      },
+      {
+        "id": "51qj7258",
+        "type": "button",
+        "props": {
+          "text": "Register now",
+          "href": "https://",
+          "bg": "#1e40af",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "qm4oqygv",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

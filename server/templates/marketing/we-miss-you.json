@@ -1,0 +1,175 @@
+{
+  "id": "marketing.we-miss-you",
+  "name": "Win-back offer",
+  "category": "marketing",
+  "description": "Re-engage customers who have gone quiet",
+  "tags": [
+    "marketing",
+    "offer"
+  ],
+  "accent": "#e11d48",
+  "doc": {
+    "settings": {
+      "bg": "#fde8ec",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#e11d48",
+      "preheader": "It has been a while. Here is a thank-you for being part of our story.",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "5gf76af2",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#e11d48",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "1c4uv3n5",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "We miss you",
+          "image": "",
+          "bg": "#e11d48",
+          "bgImage": "",
+          "title": "Come back for 25% off",
+          "subtitle": "It has been a while. Here is a thank-you for being part of our story.",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 40,
+          "subSize": 17,
+          "buttonText": "Shop with 25% off",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#e11d48",
+          "align": "center",
+          "padY": 58,
+          "padX": 32
+        }
+      },
+      {
+        "id": "j1ejlt91",
+        "type": "spacer",
+        "props": {
+          "height": 8
+        }
+      },
+      {
+        "id": "ktb1wk1x",
+        "type": "coupon",
+        "props": {
+          "label": "Use code",
+          "code": "WELCOME25",
+          "note": "Valid for 7 days on your next order",
+          "bg": "#fff1f2",
+          "borderColor": "#e11d48",
+          "codeColor": "#881337",
+          "padY": 16,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ev75m04p",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nA lot has changed since your last visit. We would love to show you what is new.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "h5ccagyd",
+        "type": "columns",
+        "props": {
+          "items": [
+            {
+              "emoji": "🆕",
+              "image": "",
+              "title": "New collection",
+              "text": "Fresh arrivals every week."
+            },
+            {
+              "emoji": "🚚",
+              "image": "",
+              "title": "Faster delivery",
+              "text": "Most orders arrive in 2–3 days."
+            },
+            {
+              "emoji": "💬",
+              "image": "",
+              "title": "Better support",
+              "text": "Real people, quick replies."
+            }
+          ],
+          "titleColor": "#881337",
+          "textColor": "#4b5563",
+          "align": "center",
+          "fontSize": 14,
+          "padY": 14,
+          "padX": 24,
+          "bg": "",
+          "cardBg": "#fff1f2",
+          "cardBorder": "#fad6de",
+          "cardRadius": 12
+        }
+      },
+      {
+        "id": "s4s2z7yn",
+        "type": "button",
+        "props": {
+          "text": "Shop with 25% off",
+          "href": "https://",
+          "bg": "#e11d48",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "2r7mjpqw",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

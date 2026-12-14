@@ -1,0 +1,158 @@
+{
+  "id": "welcome.thank-you-subscribing",
+  "name": "Thanks for subscribing",
+  "category": "welcome",
+  "description": "Confirm a newsletter subscription",
+  "tags": [
+    "welcome",
+    "heroFeatures"
+  ],
+  "accent": "#0d9488",
+  "doc": {
+    "settings": {
+      "bg": "#dff5f1",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#0d9488",
+      "preheader": "Great things are coming to your inbox",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "llecfyit",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#0d9488",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ntf4r68x",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "You’re in",
+          "image": "",
+          "bg": "#0d9488",
+          "bgImage": "",
+          "title": "Thanks for subscribing!",
+          "subtitle": "Great things are coming to your inbox",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "Read our latest issue",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#0d9488",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "dvueau8e",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nYou are now on the list. Here is what you can expect from us.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "bznyp9o0",
+        "type": "columns",
+        "props": {
+          "items": [
+            {
+              "emoji": "📬",
+              "image": "",
+              "title": "Every Friday",
+              "text": "One short, useful email."
+            },
+            {
+              "emoji": "🎁",
+              "image": "",
+              "title": "Subscriber perks",
+              "text": "Early access and offers."
+            },
+            {
+              "emoji": "🙋",
+              "image": "",
+              "title": "Ask us anything",
+              "text": "Just hit reply."
+            }
+          ],
+          "titleColor": "#134e4a",
+          "textColor": "#4b5563",
+          "align": "center",
+          "fontSize": 14,
+          "padY": 14,
+          "padX": 24,
+          "bg": "",
+          "cardBg": "#f0fdfa",
+          "cardBorder": "#d3ecea",
+          "cardRadius": 12
+        }
+      },
+      {
+        "id": "yfh0xb5d",
+        "type": "spacer",
+        "props": {
+          "height": 12
+        }
+      },
+      {
+        "id": "2d13tw6v",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#0d9488",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "6zkq3ok0",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

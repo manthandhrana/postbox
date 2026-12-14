@@ -1,0 +1,175 @@
+{
+  "id": "marketing.case-study",
+  "name": "Customer case study",
+  "category": "marketing",
+  "description": "Tell a success story with results",
+  "tags": [
+    "marketing",
+    "stats"
+  ],
+  "accent": "#0d9488",
+  "doc": {
+    "settings": {
+      "bg": "#dff5f1",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#0d9488",
+      "preheader": "A small team, a clear plan and the right tools",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "5mvj7dfg",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#0d9488",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "wdw9b9aq",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Customer story",
+          "image": "",
+          "bg": "#0d9488",
+          "bgImage": "",
+          "title": "How Greenleaf grew sales by 140%",
+          "subtitle": "A small team, a clear plan and the right tools",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#0d9488",
+          "align": "center",
+          "padY": 44,
+          "padX": 32
+        }
+      },
+      {
+        "id": "jjlpj331",
+        "type": "stats",
+        "props": {
+          "items": [
+            {
+              "value": "140%",
+              "label": "Sales growth"
+            },
+            {
+              "value": "6 wks",
+              "label": "Time to results"
+            },
+            {
+              "value": "4.9/5",
+              "label": "Customer rating"
+            }
+          ],
+          "valueColor": "#0d9488",
+          "labelColor": "#6b7280",
+          "bg": "#f0fdfa",
+          "dividers": true,
+          "padY": 26,
+          "padX": 24
+        }
+      },
+      {
+        "id": "rajac4jy",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nGreenleaf is a family-run store with a big ambition. Here is how they turned a handful of customers into a loyal community.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "xowhv574",
+        "type": "testimonial",
+        "props": {
+          "text": "We stopped guessing and started growing. It changed how we run the business.",
+          "name": "Anita Desai",
+          "role": "Owner, Greenleaf",
+          "avatar": "",
+          "stars": true,
+          "accent": "#0d9488",
+          "bg": "#f0fdfa",
+          "border": "#cfeae7",
+          "radius": 14,
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "mhyvw6wk",
+        "type": "button",
+        "props": {
+          "text": "Read the full story",
+          "href": "https://",
+          "bg": "#0d9488",
+          "color": "#ffffff",
+          "radius": 10,
+          "fontSize": 16,
+          "btnPadY": 14,
+          "btnPadX": 28,
+          "align": "center",
+          "padY": 22,
+          "padX": 32
+        }
+      },
+      {
+        "id": "7m8nipoq",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#0d9488",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "heuwnsns",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

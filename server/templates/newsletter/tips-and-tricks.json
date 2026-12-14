@@ -1,0 +1,162 @@
+{
+  "id": "newsletter.tips-and-tricks",
+  "name": "Tips & tricks",
+  "category": "newsletter",
+  "description": "Teach one useful skill in three steps",
+  "tags": [
+    "newsletter",
+    "steps"
+  ],
+  "accent": "#0d9488",
+  "doc": {
+    "settings": {
+      "bg": "#dff5f1",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "textColor": "#1f2937",
+      "linkColor": "#0d9488",
+      "preheader": "Three habits that save hours every week",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "jmo2v6j3",
+        "type": "header",
+        "props": {
+          "brand": "Your Brand",
+          "emoji": "✉️",
+          "logo": "",
+          "accent": "#0d9488",
+          "color": "",
+          "bg": "#ffffff",
+          "align": "left",
+          "line": true,
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://"
+            },
+            {
+              "label": "Contact",
+              "href": "https://"
+            }
+          ],
+          "padY": 18,
+          "padX": 32
+        }
+      },
+      {
+        "id": "u3h2em62",
+        "type": "hero",
+        "props": {
+          "emoji": "",
+          "eyebrow": "Quick tips",
+          "image": "",
+          "bg": "#0d9488",
+          "bgImage": "",
+          "title": "Work smarter in 10 minutes",
+          "subtitle": "Three habits that save hours every week",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 34,
+          "subSize": 17,
+          "buttonText": "Get the free cheat sheet",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#0d9488",
+          "align": "center",
+          "padY": 56,
+          "padX": 32
+        }
+      },
+      {
+        "id": "03tigfig",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nYou do not need a new tool to be more productive. Start with these three simple habits.",
+          "fontSize": 16,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "left",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "iarj01q6",
+        "type": "steps",
+        "props": {
+          "items": [
+            {
+              "title": "Plan tomorrow tonight",
+              "text": "Write your top three tasks before you log off."
+            },
+            {
+              "title": "Batch your messages",
+              "text": "Check email at fixed times, not all day."
+            },
+            {
+              "title": "Protect one focus hour",
+              "text": "Silence notifications and do your hardest task first."
+            }
+          ],
+          "accent": "#0d9488",
+          "numberColor": "#ffffff",
+          "titleColor": "#134e4a",
+          "textColor": "",
+          "padY": 10,
+          "padX": 32
+        }
+      },
+      {
+        "id": "ucjfv2us",
+        "type": "card",
+        "props": {
+          "eyebrow": "Pro tip",
+          "title": "Try the two-minute rule",
+          "text": "If a task takes less than two minutes, do it now instead of adding it to your list.",
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "accent": "#0d9488",
+          "bg": "#f0fdfa",
+          "border": "#cfeae7",
+          "radius": 14,
+          "accentBar": true,
+          "align": "left",
+          "innerPad": 24,
+          "titleColor": "#134e4a",
+          "padY": 12,
+          "padX": 32
+        }
+      },
+      {
+        "id": "96wtpwb4",
+        "type": "signature",
+        "props": {
+          "greeting": "Warm regards,",
+          "name": "{{sender|Your Name}}",
+          "role": "Your role · Your company",
+          "contact": "you@example.com · +91 00000 00000",
+          "accent": "#0d9488",
+          "avatar": "",
+          "padY": 14,
+          "padX": 32
+        }
+      },
+      {
+        "id": "zyd93hjt",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

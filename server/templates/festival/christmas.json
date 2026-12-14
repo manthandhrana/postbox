@@ -1,0 +1,101 @@
+{
+  "id": "festival.christmas",
+  "name": "Christmas greetings",
+  "category": "festival",
+  "description": "Season’s greetings for customers and friends",
+  "tags": [
+    "festival",
+    "festive"
+  ],
+  "accent": "#059669",
+  "doc": {
+    "settings": {
+      "bg": "#e3f6ec",
+      "contentBg": "#ffffff",
+      "width": 600,
+      "fontFamily": "Georgia, Times New Roman, serif",
+      "textColor": "#1f2937",
+      "linkColor": "#059669",
+      "preheader": "Wishing you peace, love and joy",
+      "radius": 16
+    },
+    "blocks": [
+      {
+        "id": "06krlhw0",
+        "type": "hero",
+        "props": {
+          "emoji": "🎄",
+          "eyebrow": "Season’s greetings",
+          "image": "",
+          "bg": "#059669",
+          "bgImage": "",
+          "title": "Merry Christmas!",
+          "subtitle": "Wishing you peace, love and joy",
+          "titleColor": "#ffffff",
+          "subColor": "rgba(255,255,255,0.86)",
+          "titleSize": 38,
+          "subSize": 17,
+          "buttonText": "",
+          "buttonUrl": "https://",
+          "buttonBg": "#ffffff",
+          "buttonColor": "#059669",
+          "align": "center",
+          "padY": 64,
+          "padX": 32
+        }
+      },
+      {
+        "id": "8ih3bh06",
+        "type": "text",
+        "props": {
+          "text": "Hi {{name|there}},\n\nThis Christmas, we are thankful for you. May your home be filled with warmth, laughter and the people you love most.",
+          "fontSize": 17,
+          "lineHeight": 1.7,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "0gdfzdmt",
+        "type": "quote",
+        "props": {
+          "text": "Christmas is not a time or a season, but a state of mind.",
+          "author": "Calvin Coolidge",
+          "color": "",
+          "accent": "#059669",
+          "fontSize": 19,
+          "padY": 16,
+          "padX": 32
+        }
+      },
+      {
+        "id": "xevxuwrp",
+        "type": "text",
+        "props": {
+          "text": "Merry Christmas from all of us,\n**{{sender|Your Name}}**",
+          "fontSize": 16,
+          "lineHeight": 1.6,
+          "color": "",
+          "align": "center",
+          "padY": 20,
+          "padX": 32
+        }
+      },
+      {
+        "id": "z1abh60c",
+        "type": "footer",
+        "props": {
+          "text": "You are receiving this email because you are in our contact list.\nReply with \"unsubscribe\" to stop receiving emails.\n{{sender|Your Company}} · Your address, City, India",
+          "color": "#9ca3af",
+          "fontSize": 12,
+          "align": "center",
+          "padY": 26,
+          "padX": 32,
+          "bg": "#f8fafc"
+        }
+      }
+    ]
+  }
+}

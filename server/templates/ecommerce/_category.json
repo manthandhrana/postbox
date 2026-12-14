@@ -1,0 +1,7 @@
+{
+  "id": "ecommerce",
+  "label": "Offers & Shopping",
+  "icon": "🛍️",
+  "order": 4,
+  "description": "Sales, carts, orders and shipping"
+}
