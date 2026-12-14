@@ -9,6 +9,7 @@
   },
   "scripts": {
     "start": "node src/server.js",
+    "build": "echo \"API has no build step\"",
     "dev": "node --watch src/server.js",
     "templates:generate": "node scripts/generateTemplates.js",
     "sync:renderer": "node scripts/syncRenderer.js",
