@@ -1,8 +1,7 @@
-import fs from 'node:fs';
-import path from 'node:path';
 import nodemailer from 'nodemailer';
 import { HttpError } from '../utils/httpError.js';
-import { config } from '../config/index.js';
+import { store } from '../lib/store.js';
+import { UPLOAD_NAME_RE, uploadKey } from '../utils/uploads.js';
 
 export function buildTransport({ host, port, secure, user, pass, servername }) {
   return nodemailer.createTransport({
@@ -56,21 +55,20 @@ export function isQuotaError(err) {
   return [550, 552, 554, 421, 450, 451, 454].includes(err?.responseCode) && /(quota|limit|too many|exceeded|rate|blocked|suspend)/i.test(text);
 }
 
-// Images uploaded through the editor are referenced as /uploads/<file>. Recipients cannot open
-// your localhost, so those images are embedded as inline (CID) attachments at send time.
-export function inlineLocalImages(html) {
-  const attachments = [];
-  const seen = new Map();
-  const out = html.replace(/src="(?:https?:\/\/[^"/]+)?\/uploads\/([A-Za-z0-9._-]+)"/g, (whole, name) => {
-    const full = path.join(config.uploadsDir, name);
-    if (!fs.existsSync(full)) return whole;
-    if (!seen.has(name)) {
-      const cid = `${name}@bulkmailer`;
-      seen.set(name, cid);
-      attachments.push({ filename: name, content: fs.readFileSync(full), cid, contentDisposition: 'inline' });
-    }
-    return `src="cid:${seen.get(name)}"`;
-  });
+// Images uploaded through the editor are referenced as /uploads/<file> (or https://<api-host>/uploads/<file>).
+// They are embedded as inline (CID) attachments at send time, so recipients see them without loading anything.
+const UPLOAD_SRC_RE = /src="(?:https?:\/\/[^"/]+)?\/uploads\/([A-Za-z0-9._-]+)"/g;
+
+export async function inlineLocalImages(html) {
+  const names = [...new Set([...html.matchAll(UPLOAD_SRC_RE)].map((m) => m[1]))].filter((n) => UPLOAD_NAME_RE.test(n));
+  const found = new Map();
+  for (const name of names) {
+    const content = await store.getBytes(uploadKey(name));
+    if (content) found.set(name, content);
+  }
+  const cidOf = (name) => `${name}@bulkmailer`;
+  const out = html.replace(UPLOAD_SRC_RE, (whole, name) => (found.has(name) ? `src="cid:${cidOf(name)}"` : whole));
+  const attachments = [...found].map(([name, content]) => ({ filename: name, content, cid: cidOf(name), contentDisposition: 'inline' }));
   return { html: out, attachments };
 }
 

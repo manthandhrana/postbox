@@ -10,6 +10,7 @@ import * as rec from '../controllers/recipient.controller.js';
 import * as up from '../controllers/upload.controller.js';
 import * as dash from '../controllers/dashboard.controller.js';
 import { saveTemplateSchema } from '../services/template.service.js';
+import { store } from '../lib/store.js';
 
 const router = Router();
 
@@ -32,11 +33,13 @@ const perSession = (windowMs, limit, message) =>
     message: { message },
   });
 const testLimiter = perSession(10 * 60 * 1000, 10, 'Too many test emails. Please wait a few minutes.');
-const sendLimiter = perSession(60 * 60 * 1000, 20, 'Too many campaigns started in the last hour.');
+// A bulk send is many small batch requests (see send.service.js); the daily limit is the real cap on volume.
+const batchLimiter = perSession(60 * 60 * 1000, 2000, 'Too many send requests in the last hour.');
+const campaignLimiter = perSession(60 * 60 * 1000, 60, 'Too many campaigns in the last hour.');
 const fileLimiter = perSession(10 * 60 * 1000, 40, 'Too many uploads. Please wait a few minutes.');
 const apiLimiter = rateLimit({ windowMs: 60 * 1000, limit: 240, standardHeaders: true, legacyHeaders: false });
 
-router.get('/health', (_req, res) => res.json({ ok: true }));
+router.get('/health', (_req, res) => res.json({ ok: true, storage: store.kind, persistent: store.persistent }));
 
 // --- public
 router.get('/auth/providers', auth.providers);
@@ -62,10 +65,8 @@ router.post('/recipients/parse', fileLimiter, recipientUpload.array('files', 5),
 router.post('/uploads/image', fileLimiter, imageUpload.single('image'), up.uploadImage);
 
 router.get('/mail/usage', mail.usage);
-router.post('/mail/send', sendLimiter, validate(mail.sendSchema), mail.send);
+router.post('/mail/batch', batchLimiter, validate(mail.batchSchema), mail.batch);
 router.post('/mail/test', testLimiter, validate(mail.testSchema), mail.sendTest);
-router.get('/mail/jobs/:id', mail.jobStatus);
-router.post('/mail/jobs/:id/cancel', mail.cancel);
-router.get('/mail/jobs/:id/report', mail.report);
+router.post('/mail/campaigns', campaignLimiter, validate(mail.campaignSchema), mail.saveCampaign);
 
 export default router;

@@ -1,47 +1,28 @@
-import fs from 'node:fs/promises';
-import path from 'node:path';
-import { config } from '../config/index.js';
+import { store, accountKey } from '../lib/store.js';
 
 // Dashboard numbers: emails sent per day and a short history of finished campaigns, per account.
-// Stored in data/stats.json (no recipient addresses and no message content are kept here).
-let file = null;
-let store = {};
-let timer = null;
-let dirty = false;
-let writing = Promise.resolve();
-
-export async function initStats(target = config.statsFile) {
-  file = target;
-  await fs.mkdir(path.dirname(file), { recursive: true });
-  try {
-    store = JSON.parse(await fs.readFile(file, 'utf8'));
-  } catch {
-    store = {};
-  }
-}
-
-const key = (email) => String(email).trim().toLowerCase();
+// Stored as stats:<account> (no recipient addresses and no message content are kept here).
+const keyOf = (email) => `stats:${accountKey(email)}`;
 const dayKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
-function rec(email) {
-  const k = key(email);
-  if (!store[k]) store[k] = { daily: {}, campaigns: [], total: 0 };
-  return store[k];
+async function load(email) {
+  const r = await store.get(keyOf(email));
+  return { daily: r?.daily || {}, campaigns: Array.isArray(r?.campaigns) ? r.campaigns : [], total: r?.total || 0 };
 }
 
-export function recordDaily(email, n = 1, now = new Date()) {
-  const r = rec(email);
+export async function recordDaily(email, n = 1, now = new Date()) {
+  const r = await load(email);
   const d = dayKey(now);
   r.daily[d] = (r.daily[d] || 0) + n;
   r.total += n;
   const days = Object.keys(r.daily).sort();
   for (const old of days.slice(0, Math.max(0, days.length - 90))) delete r.daily[old];
-  schedule();
+  await store.set(keyOf(email), r);
 }
 
-export function addCampaign(email, c) {
-  const r = rec(email);
-  r.campaigns.unshift({
+export async function addCampaign(email, c) {
+  const r = await load(email);
+  const entry = {
     id: String(c.id),
     subject: String(c.subject || '').slice(0, 120),
     status: c.status,
@@ -51,13 +32,13 @@ export function addCampaign(email, c) {
     skipped: c.skipped,
     startedAt: c.startedAt,
     finishedAt: c.finishedAt,
-  });
-  r.campaigns = r.campaigns.slice(0, 50);
-  schedule();
+  };
+  r.campaigns = [entry, ...r.campaigns.filter((x) => x.id !== entry.id)].slice(0, 50);
+  await store.set(keyOf(email), r);
 }
 
-export function getDashboardStats(email, now = new Date()) {
-  const r = rec(email);
+export async function getDashboardStats(email, now = new Date()) {
+  const r = await load(email);
   const daily = [];
   for (let i = 13; i >= 0; i--) {
     const d = new Date(now);
@@ -77,27 +58,4 @@ export function getDashboardStats(email, now = new Date()) {
     daily,
     campaigns: r.campaigns.slice(0, 8),
   };
-}
-
-function schedule() {
-  dirty = true;
-  if (timer || !file) return;
-  timer = setTimeout(() => {
-    timer = null;
-    flushStats().catch(() => {});
-  }, 300);
-}
-
-export function flushStats() {
-  if (!file || !dirty) return writing;
-  dirty = false;
-  const data = JSON.stringify(store);
-  const target = file;
-  writing = writing
-    .then(async () => {
-      await fs.writeFile(`${target}.tmp`, data);
-      await fs.rename(`${target}.tmp`, target);
-    })
-    .catch((e) => console.error('Could not save stats:', e.message));
-  return writing;
 }

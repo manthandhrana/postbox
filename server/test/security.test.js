@@ -1,12 +1,19 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import zlib from 'node:zlib';
+import fs from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
 import { sanitizeHtml, sanitizeStyle, renderEmail, newBlock, BLOCK_TYPES } from '../src/lib/renderEmail.js';
 import { isPrivateIp, resolveSafeSmtp } from '../src/utils/netGuard.js';
-import { assertNotLocked, recordFailure, recordSuccess, _resetForTests } from '../src/services/loginGuard.service.js';
+import { assertNotLocked, recordFailure, recordSuccess } from '../src/services/loginGuard.service.js';
 import { assertSafeZip } from '../src/services/recipient.service.js';
 import { detectImageType } from '../src/controllers/upload.controller.js';
-import { reportCsv } from '../src/utils/csv.js';
+import { createFileStore, setStore } from '../src/lib/store.js';
+// The send report is built in the browser now; this is the same file the React app uses.
+import { reportCsv } from '../../client/src/lib/csv.js';
+
+const freshStore = async () => setStore(createFileStore(await fs.mkdtemp(path.join(os.tmpdir(), 'bm-sec-'))));
 
 /* ---------- custom HTML block: XSS ---------- */
 const XSS = [
@@ -90,20 +97,20 @@ test('custom SMTP host: internal targets and odd ports are refused', async () =>
 });
 
 /* ---------- brute force ---------- */
-test('5 wrong passwords lock the account for 15 minutes; success resets the account counter', () => {
-  _resetForTests();
+test('5 wrong passwords lock the account for 15 minutes; success resets the account counter', async () => {
+  await freshStore();
   const t = 1_000_000;
-  for (let i = 0; i < 4; i++) recordFailure('a@x.com', '1.1.1.1', t + i);
-  assert.doesNotThrow(() => assertNotLocked('a@x.com', '9.9.9.9', t + 10));
-  recordFailure('a@x.com', '1.1.1.1', t + 5);
-  assert.throws(() => assertNotLocked('a@x.com', '9.9.9.9', t + 10), /Too many failed/); // locked from any IP
-  assert.throws(() => assertNotLocked('other@x.com', '1.1.1.1', t + 10), /Too many failed/); // and that IP is locked for others
-  assert.doesNotThrow(() => assertNotLocked('a@x.com', '9.9.9.9', t + 16 * 60 * 1000)); // lock expires
-  _resetForTests();
-  recordFailure('b@x.com', '2.2.2.2', t);
-  recordSuccess('b@x.com', '2.2.2.2');
-  for (let i = 0; i < 3; i++) recordFailure('b@x.com', '3.3.3.3', t + i);
-  assert.doesNotThrow(() => assertNotLocked('b@x.com', '3.3.3.3', t + 10));
+  for (let i = 0; i < 4; i++) await recordFailure('a@x.com', '1.1.1.1', t + i);
+  await assert.doesNotReject(() => assertNotLocked('a@x.com', '9.9.9.9', t + 10));
+  await recordFailure('a@x.com', '1.1.1.1', t + 5);
+  await assert.rejects(() => assertNotLocked('a@x.com', '9.9.9.9', t + 10), /Too many failed/); // locked from any IP
+  await assert.rejects(() => assertNotLocked('other@x.com', '1.1.1.1', t + 10), /Too many failed/); // and that IP is locked for others
+  await assert.doesNotReject(() => assertNotLocked('a@x.com', '9.9.9.9', t + 16 * 60 * 1000)); // lock expires
+  await freshStore();
+  await recordFailure('b@x.com', '2.2.2.2', t);
+  await recordSuccess('b@x.com');
+  for (let i = 0; i < 3; i++) await recordFailure('b@x.com', '3.3.3.3', t + i);
+  await assert.doesNotReject(() => assertNotLocked('b@x.com', '3.3.3.3', t + 10));
 });
 
 /* ---------- uploads and files ---------- */

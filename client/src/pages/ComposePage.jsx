@@ -9,9 +9,9 @@ import UsageMeter from '../components/UsageMeter.jsx';
 import EmailPreview from '../components/EmailPreview.jsx';
 import Modal from '../components/Modal.jsx';
 import { downloadBlob, fmtDuration, SAMPLE_VARS } from '../lib/util.js';
+import { ACTIVE, useSendJob, startJob, cancelJob, clearJob } from '../lib/sender.js';
+import { reportCsv } from '../lib/csv.js';
 
-const ACTIVE = ['queued', 'running'];
-const JOB_KEY = 'postbox_job';
 const SPEEDS = [
   [500, 'Fast: 0.5 s between emails'],
   [2000, 'Normal: 2 s between emails'],
@@ -24,6 +24,7 @@ const STATUS_TEXT = {
   completed: 'Finished',
   cancelled: 'Stopped',
   stopped_limit: 'Stopped: provider limit reached',
+  stopped_daily: 'Stopped: daily limit reached',
   stopped_errors: 'Stopped: too many errors',
   failed: 'Failed',
 };
@@ -34,7 +35,7 @@ export default function ComposePage() {
   const navigate = useNavigate();
   const [toastNode, toast] = useToast();
 
-  const [job, setJob] = useState(null);
+  const job = useSendJob();
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [testOpen, setTestOpen] = useState(false);
   const [testTo, setTestTo] = useState(user.email);
@@ -60,48 +61,39 @@ export default function ComposePage() {
     return { ...SAMPLE_VARS, sender: c.fromName || SAMPLE_VARS.sender, ...(first || {}) };
   }, [recipients, c.fromName]);
 
-  // Come back to a running or finished send after visiting another page.
+  // Progress arrives after each batch; this keeps the elapsed time moving in between.
+  const [, setTick] = useState(0);
   useEffect(() => {
-    const id = sessionStorage.getItem(JOB_KEY);
-    if (!id) return;
-    api.job(id).then((d) => setJob(d.job)).catch(() => sessionStorage.removeItem(JOB_KEY));
-  }, []);
-
-  useEffect(() => {
-    if (!job || !ACTIVE.includes(job.status)) return undefined;
-    const timer = setInterval(async () => {
-      try {
-        const d = await api.job(job.id);
-        setJob(d.job);
-        if (!ACTIVE.includes(d.job.status)) refreshUsage();
-      } catch {
-        /* keep polling */
-      }
-    }, 1500);
+    if (!running) return undefined;
+    const timer = setInterval(() => setTick((n) => n + 1), 1000);
     return () => clearInterval(timer);
-  }, [job?.id, job?.status, refreshUsage]);
+  }, [running]);
 
   async function startSend() {
     setConfirmOpen(false);
     setBusy(true);
     setError('');
     try {
-      const d = await api.send({
-        doc: c.doc,
-        subject: c.subject,
-        fromName: c.fromName,
-        replyTo: c.replyTo,
-        recipients,
-        delayMs: c.delayMs,
-        onLimit: c.onLimit,
-      });
-      sessionStorage.setItem(JOB_KEY, d.job.id);
-      setJob(d.job);
-      refreshUsage();
+      // Fresh numbers: emails sent from another tab or device count too.
+      const u = (await api.usage()).usage;
+      let toSend = recipients;
+      let skipped = [];
+      if (recipients.length > u.remaining) {
+        if (c.onLimit === 'block' || u.remaining === 0) {
+          throw new Error(
+            u.remaining === 0
+              ? `Daily limit reached (${u.used}/${u.limit}). You can send again when older emails leave the 24-hour window.`
+              : `You are about to send ${recipients.length} emails but only ${u.remaining} are left in your daily limit (${u.limit}).`,
+          );
+        }
+        toSend = recipients.slice(0, u.remaining);
+        skipped = recipients.slice(u.remaining);
+      }
+      startJob({ doc: c.doc, subject: c.subject, fromName: c.fromName, replyTo: c.replyTo, recipients: toSend, skipped, delayMs: c.delayMs });
     } catch (e) {
       setError(e.message);
-      refreshUsage();
     } finally {
+      refreshUsage();
       setBusy(false);
     }
   }
@@ -120,21 +112,8 @@ export default function ComposePage() {
     }
   }
 
-  async function cancel() {
-    try {
-      const d = await api.cancelJob(job.id);
-      setJob(d.job);
-    } catch (e) {
-      toast(e.message, 'error');
-    }
-  }
-
-  async function report() {
-    try {
-      downloadBlob(await api.report(job.id), 'send-report.csv');
-    } catch (e) {
-      toast(e.message, 'error');
-    }
+  function report() {
+    downloadBlob(new Blob([reportCsv(job)], { type: 'text/csv;charset=utf-8' }), 'send-report.csv');
   }
 
   const finishedMs = job ? (job.finishedAt || Date.now()) - (job.startedAt || Date.now()) : 0;
@@ -204,7 +183,7 @@ export default function ComposePage() {
 
         <aside className="compose-side">
           <section className="card sticky">
-            <UsageMeter pending={sendCount} />
+            <UsageMeter pending={running ? 0 : sendCount} />
 
             <hr className="sep" />
 
@@ -260,6 +239,8 @@ export default function ComposePage() {
                   <div><span className="muted">Failed</span><strong>{job.failed}</strong></div>
                   <div><span className="muted">Not sent</span><strong>{job.skipped}</strong></div>
                 </div>
+                {job.stopping && <div className="alert alert-warn">Stopping after the emails already on their way…</div>}
+                {running && !job.stopping && <p className="muted small">Keep this tab open until sending finishes. You can use other pages of the app meanwhile.</p>}
                 {job.message && <div className="alert alert-warn">{job.message}</div>}
                 {job.failures.length > 0 && (
                   <details className="small">
@@ -272,10 +253,10 @@ export default function ComposePage() {
                   </details>
                 )}
                 <div className="row wrap">
-                  {running && <button className="btn btn-danger btn-sm" onClick={cancel}>Stop sending</button>}
+                  {running && <button className="btn btn-danger btn-sm" disabled={job.stopping} onClick={cancelJob}>Stop sending</button>}
                   {!running && <button className="btn btn-sm" onClick={report}>Download report (CSV)</button>}
                   {!running && (
-                    <button className="btn btn-ghost btn-sm" onClick={() => { sessionStorage.removeItem(JOB_KEY); setJob(null); }}>
+                    <button className="btn btn-ghost btn-sm" onClick={clearJob}>
                       Dismiss
                     </button>
                   )}
@@ -304,7 +285,7 @@ export default function ComposePage() {
             <dt>Recipients</dt><dd>{sendCount} of {count}</dd>
             <dt>Duration</dt><dd>about {fmtDuration(sendCount * c.delayMs)}</dd>
           </dl>
-          <p className="muted small">Keep this browser tab open or not, sending continues on the server. You can stop it any time.</p>
+          <p className="muted small">Sending runs from this browser tab: keep it open until it finishes. You can stop it any time.</p>
         </Modal>
       )}
 

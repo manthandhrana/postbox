@@ -1,19 +1,16 @@
-import jwt from 'jsonwebtoken';
-import { config } from '../config/index.js';
-import { getSession } from '../services/session.service.js';
+import { resolveSession } from '../services/session.service.js';
 import { HttpError } from '../utils/httpError.js';
 
-export function requireAuth(req, _res, next) {
+export async function requireAuth(req, _res, next) {
   const header = req.headers.authorization || '';
   const token = header.startsWith('Bearer ') ? header.slice(7) : null;
   if (!token) return next(new HttpError(401, 'Please log in first.'));
   try {
-    const { sid } = jwt.verify(token, config.jwtSecret, { algorithms: ['HS256'] });
-    const session = getSession(sid);
-    if (!session) throw new Error('no session');
+    const session = await resolveSession(token);
+    if (!session) return next(new HttpError(401, 'Your session has expired. Please log in again.'));
     req.mailSession = session;
     next();
-  } catch {
-    next(new HttpError(401, 'Your session has expired. Please log in again.'));
+  } catch (err) {
+    next(err); // storage problem, not a login problem
   }
 }

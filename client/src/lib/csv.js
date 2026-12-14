@@ -1,5 +1,5 @@
-// CSV report of a send job. Cells that start with = + - @ would be executed as formulas when the file is opened in
-// Excel (CSV injection), so they get a leading apostrophe.
+// CSV report of a send. Cells that start with = + - @ would be executed as formulas when the file is opened in
+// Excel (CSV injection), so they get a leading apostrophe. (Covered by the server's security tests.)
 const q = (v) => `"${String(v ?? '').replace(/^[=+\-@\t\r]/, "'$&").replace(/"/g, '""')}"`;
 
 export function reportCsv(job) {

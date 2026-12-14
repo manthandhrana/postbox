@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import { z } from 'zod';
 import { config } from '../config/index.js';
 import { BLOCK_TYPES } from '../lib/renderEmail.js';
+import { store, accountKey } from '../lib/store.js';
 import { HttpError } from '../utils/httpError.js';
 
 /* ---------------------------- schema ---------------------------- */
@@ -69,25 +70,17 @@ export async function loadBuiltinTemplates(dir = config.templatesDir) {
   builtin.categories.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 }
 
-/* ---------------------------- custom templates (per account, JSON file) ---------------------------- */
+/* ---------------------------- custom templates (per account, in the store) ---------------------------- */
 
-const customFile = (email) =>
-  path.join(config.dataDir, 'custom-templates', `${crypto.createHash('sha256').update(email.toLowerCase()).digest('hex').slice(0, 24)}.json`);
+const customKey = (email) => `templates:${accountKey(email)}`;
 
 async function readCustom(email) {
-  try {
-    return JSON.parse(await fs.readFile(customFile(email), 'utf8'));
-  } catch {
-    return [];
-  }
+  const list = await store.get(customKey(email));
+  return Array.isArray(list) ? list : [];
 }
 
 async function writeCustom(email, list) {
-  const file = customFile(email);
-  await fs.mkdir(path.dirname(file), { recursive: true });
-  const tmp = `${file}.tmp`;
-  await fs.writeFile(tmp, JSON.stringify(list));
-  await fs.rename(tmp, file);
+  await store.set(customKey(email), list);
 }
 
 function accentOf(doc) {

@@ -7,6 +7,8 @@ import morgan from 'morgan';
 import { config } from './config/index.js';
 import routes from './routes/index.js';
 import { notFound, errorHandler } from './middlewares/error.js';
+import { serveUpload } from './controllers/upload.controller.js';
+import { loadBuiltinTemplates } from './services/template.service.js';
 
 export function createApp() {
   const app = express();
@@ -52,31 +54,34 @@ export function createApp() {
   app.use(morgan(config.isProd ? 'combined' : 'dev')); // request lines only, bodies (passwords) are never logged
   app.use(express.json({ limit: '2mb' }));
 
-  app.use(
-    '/uploads',
-    express.static(config.uploadsDir, {
-      index: false,
-      maxAge: '7d',
-      setHeaders: (res) => {
-        res.setHeader('X-Content-Type-Options', 'nosniff');
-        res.setHeader('Content-Security-Policy', "default-src 'none'; img-src 'self'; sandbox");
-      },
-    }),
-  );
+  // The ready-made templates are read from disk once, on the first request (serverless functions have no startup hook).
+  app.use((_req, _res, next) => {
+    templatesReady ||= loadBuiltinTemplates();
+    templatesReady.then(() => next(), next);
+  });
 
+  app.get('/uploads/:name', serveUpload);
   app.use('/api', routes);
   app.use('/api', notFound);
 
-  // Production: Express also serves the built React app (client/dist).
+  // Single-server mode: Express also serves the built React app (client/dist). Not used on Vercel.
   const indexHtml = path.join(config.clientDist, 'index.html');
-  if (fs.existsSync(indexHtml)) {
+  if (!config.isVercel && fs.existsSync(indexHtml)) {
     app.use(express.static(config.clientDist));
     app.use((req, res, next) => {
       if (req.method !== 'GET' || req.path.startsWith('/uploads')) return next();
       res.sendFile(indexHtml);
     });
+  } else {
+    app.get('/', (_req, res) => res.json({ name: 'Postbox API', ok: true, health: '/api/health' }));
   }
 
   app.use(errorHandler);
   return app;
 }
+
+let templatesReady = null;
+
+// Vercel imports this file and uses the default export as the request handler. `npm start` uses it too (server.js).
+const app = createApp();
+export default app;

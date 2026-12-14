@@ -34,7 +34,7 @@ export const setUnauthorizedHandler = (fn) => {
   onUnauthorized = fn;
 };
 
-async function request(path, { method = 'GET', body, formData, raw = false } = {}) {
+async function request(path, { method = 'GET', body, formData } = {}) {
   const headers = {};
   const token = getToken();
   if (token) headers.Authorization = `Bearer ${token}`;
@@ -52,7 +52,6 @@ async function request(path, { method = 'GET', body, formData, raw = false } = {
     throw new Error('Cannot reach the server. Is the backend running?');
   }
 
-  if (raw && res.ok) return res;
   const data = await res.json().catch(() => null);
   if (!res.ok) {
     if (res.status === 401 && path !== '/auth/login') onUnauthorized();
@@ -87,9 +86,7 @@ export const api = {
     return request('/uploads/image', { method: 'POST', formData: fd });
   },
 
-  send: (body) => request('/mail/send', { method: 'POST', body }),
+  sendBatch: (body) => request('/mail/batch', { method: 'POST', body }),
+  saveCampaign: (body) => request('/mail/campaigns', { method: 'POST', body }),
   sendTest: (body) => request('/mail/test', { method: 'POST', body }),
-  job: (id) => request(`/mail/jobs/${id}`),
-  cancelJob: (id) => request(`/mail/jobs/${id}/cancel`, { method: 'POST' }),
-  report: async (id) => (await request(`/mail/jobs/${id}/report`, { raw: true })).blob(),
 };

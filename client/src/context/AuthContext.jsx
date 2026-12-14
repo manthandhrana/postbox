@@ -2,6 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import { api, getToken, setToken, setUnauthorizedHandler } from '../lib/api.js';
 import { clearTemplateCache } from '../hooks/useTemplates.js';
 import { clearDraft } from './CampaignContext.jsx';
+import { abandonJob, getJob, subscribeJob } from '../lib/sender.js';
 
 const Ctx = createContext(null);
 export const useAuth = () => useContext(Ctx);
@@ -12,10 +13,23 @@ export function AuthProvider({ children }) {
   const [loading, setLoading] = useState(Boolean(getToken()));
 
   const reset = useCallback(() => {
+    abandonJob(); // a send runs with this login; it ends with it
     setToken(null);
     setUser(null);
     setUsage(null);
     clearTemplateCache();
+  }, []);
+
+  // While a campaign is sending, each batch reports the new usage; show it at once.
+  useEffect(() => {
+    let last = null;
+    return subscribeJob(() => {
+      const job = getJob();
+      if (job?.usage && job.usage !== last) {
+        last = job.usage;
+        setUsage(job.usage);
+      }
+    });
   }, []);
 
   useEffect(() => {

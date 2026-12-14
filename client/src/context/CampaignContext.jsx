@@ -20,7 +20,6 @@ function loadDraft() {
 export function clearDraft() {
   try {
     localStorage.removeItem(DRAFT_KEY);
-    sessionStorage.removeItem('postbox_job');
   } catch {
     /* ignore */
   }

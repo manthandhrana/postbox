@@ -1,7 +1,6 @@
-import fs from 'node:fs/promises';
-import path from 'node:path';
 import crypto from 'node:crypto';
-import { config } from '../config/index.js';
+import { store } from '../lib/store.js';
+import { UPLOAD_NAME_RE, UPLOAD_MIME, uploadKey } from '../utils/uploads.js';
 import { asyncHandler } from '../utils/asyncHandler.js';
 import { HttpError } from '../utils/httpError.js';
 
@@ -19,8 +18,20 @@ export const uploadImage = asyncHandler(async (req, res) => {
   if (!req.file) throw new HttpError(400, 'Choose an image to upload.');
   const type = detectImageType(req.file.buffer);
   if (!type) throw new HttpError(400, 'Only PNG, JPG, GIF or WEBP images are allowed.');
-  await fs.mkdir(config.uploadsDir, { recursive: true });
   const name = `${crypto.randomUUID()}.${type}`;
-  await fs.writeFile(path.join(config.uploadsDir, name), req.file.buffer);
+  await store.setBytes(uploadKey(name), req.file.buffer);
   res.status(201).json({ url: `/uploads/${name}` });
+});
+
+// GET /uploads/:name - images are served from the store (express.static cannot be used on Vercel).
+export const serveUpload = asyncHandler(async (req, res) => {
+  const name = req.params.name;
+  const match = UPLOAD_NAME_RE.exec(name);
+  const buf = match ? await store.getBytes(uploadKey(name)) : null;
+  if (!buf) return res.status(404).json({ message: 'Image not found' });
+  res.setHeader('Content-Type', UPLOAD_MIME[match[1]]);
+  res.setHeader('Cache-Control', 'public, max-age=604800, immutable');
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Content-Security-Policy', "default-src 'none'; img-src 'self'; sandbox");
+  res.send(buf);
 });

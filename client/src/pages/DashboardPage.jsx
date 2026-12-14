@@ -5,6 +5,7 @@ import { api } from '../lib/api.js';
 import { useAuth } from '../context/AuthContext.jsx';
 import { useCampaign } from '../context/CampaignContext.jsx';
 import UsageMeter from '../components/UsageMeter.jsx';
+import { ACTIVE, useSendJob } from '../lib/sender.js';
 
 const STATUS = {
   completed: ['Finished', 'chip-ok'],
@@ -12,6 +13,7 @@ const STATUS = {
   queued: ['Starting', 'chip-info'],
   cancelled: ['Stopped', 'chip-warn'],
   stopped_limit: ['Limit reached', 'chip-warn'],
+  stopped_daily: ['Daily limit', 'chip-warn'],
   stopped_errors: ['Errors', 'chip-bad'],
   failed: ['Failed', 'chip-bad'],
 };
@@ -76,6 +78,8 @@ export default function DashboardPage() {
   const navigate = useNavigate();
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
+  const job = useSendJob();
+  const activeJob = job && ACTIVE.includes(job.status) ? job : null;
   const [notice] = useState(() => {
     try {
       const n = sessionStorage.getItem('postbox_notice');
@@ -110,11 +114,11 @@ export default function DashboardPage() {
       {error && <div className="alert alert-error" role="alert">{error}</div>}
       {notice && <div className="alert alert-error" role="alert">Signed in, but the test email failed: {notice}</div>}
 
-      {data?.activeJob && (
+      {activeJob && (
         <Link to="/app/compose" className="banner banner-info">
           <FiClock aria-hidden="true" />
           <span>
-            A campaign is sending now: <strong>{data.activeJob.sent}</strong> of {data.activeJob.total} sent. Open it to watch progress.
+            A campaign is sending now: <strong>{activeJob.sent}</strong> of {activeJob.total} sent. Open it to watch progress.
           </span>
           <FiArrowRight aria-hidden="true" />
         </Link>
